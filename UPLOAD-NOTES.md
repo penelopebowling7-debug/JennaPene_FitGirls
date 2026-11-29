@@ -2,6 +2,12 @@
 
 Drop these files into the repo root, replacing the existing ones (22 files as of Batch 28, still 22 in Batch 37, including the icon PNGs, tabata.js and coach-voice.json).
 
+## Batch 61: Weeks 26 and 27 (29 Nov)
+Pene: Monday 30 Nov off (Jenna driving back from QLD, two late nights). Week 25 had one or two missed sessions, so Week 26 holds steady and Week 27 steps up only if Week 26 is finished. Jenna is back on Thursdays both weeks. Shed Race #2 on Friday of Week 27.
+- **Week 26, Tue 1 to Sat 5 Dec (hold steady):** Tue Upper Strength + EMOM (negatives + new pike push ups, lat pulldown + face pulls, new bench press and seated press partner station, bench arms with new buddy moves, 5 new EMOM moves). Wed Double Tabata (Cardio + Rope, light on legs; Core + Upper) + Pilates Roller Duo with the new roller dead bug. Thu Legs + Pistols + Abs (4 move Skills Lab with single leg RDL, 6 station Booty Rotation with leg curls and Smith squats, core Tabata, Wall Sit Showdown). Fri Yoga (NTC) + Pilates Sculpt. Sat Intervals (30/30 x 10) + Handstand Skills (wall walks) + bench arms (incline press, incline curl). Saturday counts this week.
+- **Week 27, Mon 7 to Sat 12 Dec (step up if earned):** Mon Upper Strength with harder negatives, straight arm pulldowns back, standing press, preacher curl plates, 12 minute EMOM (6 moves). Tue Double Tabata (16 moves, only the rope repeats) + Pilates. Wed Yoga + Pilates. Thu Legs: pistols 2 full as Base, skater squats, new rotation (leg extension, hip thrust, Olympic bar RDL, Smith reverse lunge, goblet squat, frog jumps; bench and bar stations side by side so no clashes), new core Tabata, Dead Hang Challenge. Fri Shed Race #2 (same course). Sat optional run or walk.
+- No bands, no unweighted split squats, no 2 move stations. timer-voice.json regenerated (all lines voiced, incl. the Batch 59 and 60 lines). coach-voice.json: Tabata clips added for 11 moves that were missing them. Offline cache pj-fitness-v44.
+
 ## Batch 60: Week 25 Thursday rebuilt for Pene + Ax (25 Nov)
 Pene is training with Ax (11) on Thursday and doesn't like stations with only 2 exercises. She can do 1 to 2 full pistols and can almost do a dragon squat.
 - Title Legs + Pistols + Abs (with Ax), 50 min. Warm up: Skipping Rope (two ropes), Leg Swings, Walking Lunge with Twist, Cossack Shifts, Ankle Rocks, Deep Squat Hold.
