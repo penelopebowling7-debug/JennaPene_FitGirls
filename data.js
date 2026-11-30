@@ -16903,7 +16903,7 @@ window.SITE_DATA = {
             "label": "Wednesday",
             "title": "Yoga (NTC) + Pilates Sculpt",
             "estTime": "45 min",
-            "note": "<strong>Midweek recovery.</strong> <strong>NTC yoga class first</strong> (about 30 minutes), then 3 rounds of foam roller Pilates. Leg day tomorrow and Shed Race #2 on Friday, so breathe and slow down today. 🧘‍♀️",
+            "note": "<strong>Midweek recovery.</strong> <strong>NTC yoga class first</strong> (about 30 minutes), then 3 rounds of foam roller Pilates. Leg day tomorrow and your first Shed Race on Friday, so breathe and slow down today. 🧘‍♀️",
             "warmup": [
               {
                 "name": "Nike Training Club Yoga Class",
@@ -17433,9 +17433,9 @@ window.SITE_DATA = {
           {
             "id": "fri",
             "label": "Friday",
-            "title": "Shed Race #2",
+            "title": "Shed Race #1: Set Your Time",
             "estTime": "40 to 45 min",
-            "note": "<strong>🏁 Race day! Shed Race #2: same course, beat your time!</strong> Check your Race #1 time in last week's Finish note before you start. Run to the end of the street and back, then a station in the shed, then run again, all the way through. Tap <strong>Start Race Clock</strong>, and the moment you finish, tap Pause. Write your new time in the Finish note. Pene: run every lap. Jenna: walk the laps, or do it as a <strong>relay</strong>. Set up all the stations first!",
+            "note": "<strong>🏁 Race day! Your very first Shed Race.</strong> No time to beat yet, so today you set the record that future races chase. Run to the end of the street and back, then a station in the shed, then run again, all the way through. Tap <strong>Start Race Clock</strong>, and the moment you finish, tap Pause. Write your time in the Finish note: that is the number to beat next time! Pene: run every lap. Jenna: walk the laps, or do it as a <strong>relay</strong>. Set up all the stations first!",
             "warmup": [
               {
                 "name": "Brisk Walk",

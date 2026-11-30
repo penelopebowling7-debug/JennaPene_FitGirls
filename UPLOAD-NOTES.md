@@ -2,6 +2,9 @@
 
 Drop these files into the repo root, replacing the existing ones (22 files as of Batch 28, still 22 in Batch 37, including the icon PNGs, tabata.js and coach-voice.json).
 
+## Batch 62 (1 Dec)
+- Pene: Shed Race #1 never happened in Week 25, so Week 27 Friday is now "Shed Race #1: Set Your Time" (same course, sets the benchmark). Cache pj-fitness-v45.
+
 ## Batch 61: Weeks 26 and 27 (29 Nov)
 Pene: Monday 30 Nov off (Jenna driving back from QLD, two late nights). Week 25 had one or two missed sessions, so Week 26 holds steady and Week 27 steps up only if Week 26 is finished. Jenna is back on Thursdays both weeks. Shed Race #2 on Friday of Week 27.
 - **Week 26, Tue 1 to Sat 5 Dec (hold steady):** Tue Upper Strength + EMOM (negatives + new pike push ups, lat pulldown + face pulls, new bench press and seated press partner station, bench arms with new buddy moves, 5 new EMOM moves). Wed Double Tabata (Cardio + Rope, light on legs; Core + Upper) + Pilates Roller Duo with the new roller dead bug. Thu Legs + Pistols + Abs (4 move Skills Lab with single leg RDL, 6 station Booty Rotation with leg curls and Smith squats, core Tabata, Wall Sit Showdown). Fri Yoga (NTC) + Pilates Sculpt. Sat Intervals (30/30 x 10) + Handstand Skills (wall walks) + bench arms (incline press, incline curl). Saturday counts this week.
