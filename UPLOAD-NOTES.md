@@ -2,6 +2,9 @@
 
 Drop these files into the repo root, replacing the existing ones (22 files as of Batch 28, still 22 in Batch 37, including the icon PNGs, tabata.js and coach-voice.json).
 
+## Batch 63 (2 Dec)
+- Fix: Weeks 26 and 27 Tabata blocks (6) and EMOM blocks (2) were missing their `timer` field, so no Tabata or EMOM button showed. Added. EMOM voice lines generated. Cache pj-fitness-v46. Checked every day in Weeks 26 and 27 shows the right timer buttons.
+
 ## Batch 62 (1 Dec)
 - Pene: Shed Race #1 never happened in Week 25, so Week 27 Friday is now "Shed Race #1: Set Your Time" (same course, sets the benchmark). Cache pj-fitness-v45.
 

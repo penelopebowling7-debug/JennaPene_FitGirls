@@ -14789,6 +14789,10 @@ window.SITE_DATA = {
                 "name": "EMOM Finisher: 10 Minutes",
                 "rounds": 1,
                 "tempo": "Every minute on the minute, 10 minutes",
+                "timer": {
+                  "type": "emom",
+                  "minutes": 10
+                },
                 "formatNote": "<strong>5 brand new moves, twice through.</strong> Two ropes now, so you both skip on the rope minute!",
                 "exercises": [
                   {
@@ -14955,6 +14959,12 @@ window.SITE_DATA = {
                 "name": "Tabata A: Cardio + Rope",
                 "rounds": 1,
                 "tempo": "20 sec on / 10 sec off, 16 intervals (8 min)",
+                "timer": {
+                  "type": "tabata",
+                  "work": 20,
+                  "rest": 10,
+                  "intervals": 16
+                },
                 "formatNote": "<strong>8 moves, twice through, light on the legs</strong> because Thursday is leg day. Both of you on a rope for the skipping intervals! Base: step it. Level up: jump it and go fast.",
                 "exercises": [
                   {
@@ -15050,6 +15060,12 @@ window.SITE_DATA = {
                 "name": "Tabata B: Core + Upper",
                 "rounds": 1,
                 "tempo": "20 sec on / 10 sec off, 16 intervals (8 min)",
+                "timer": {
+                  "type": "tabata",
+                  "work": 20,
+                  "rest": 10,
+                  "intervals": 16
+                },
                 "formatNote": "<strong>Rest 2 minutes, then 8 new core and upper moves.</strong> No repeats from Tabata A. Base: knees down on plank work. Level up: full versions.",
                 "exercises": [
                   {
@@ -15531,6 +15547,12 @@ window.SITE_DATA = {
                 "name": "Core Tabata: 8 Moves",
                 "rounds": 1,
                 "tempo": "20 sec on / 10 sec off, 16 intervals (8 min)",
+                "timer": {
+                  "type": "tabata",
+                  "work": 20,
+                  "rest": 10,
+                  "intervals": 16
+                },
                 "formatNote": "<strong>Rest 2 minutes, then abs!</strong> 8 different moves, each one twice. Side by side. Base: easier version, Level up: full version.",
                 "exercises": [
                   {
@@ -16409,6 +16431,10 @@ window.SITE_DATA = {
                 "name": "EMOM Finisher: 12 Minutes",
                 "rounds": 1,
                 "tempo": "Every minute on the minute, 12 minutes",
+                "timer": {
+                  "type": "emom",
+                  "minutes": 12
+                },
                 "formatNote": "<strong>Step up: 12 minutes, 6 moves, twice through.</strong> Both on the ropes for the rope minute.",
                 "exercises": [
                   {
@@ -16598,6 +16624,12 @@ window.SITE_DATA = {
                 "name": "Tabata A: Legs + Lungs",
                 "rounds": 1,
                 "tempo": "20 sec on / 10 sec off, 16 intervals (8 min)",
+                "timer": {
+                  "type": "tabata",
+                  "work": 20,
+                  "rest": 10,
+                  "intervals": 16
+                },
                 "formatNote": "<strong>8 moves, twice through.</strong> Only the rope comes back from last Wednesday. Base: step versions. Level up: jump it, hold dumbbells on the squats and lunges.",
                 "exercises": [
                   {
@@ -16688,6 +16720,12 @@ window.SITE_DATA = {
                 "name": "Tabata B: Core + Upper",
                 "rounds": 1,
                 "tempo": "20 sec on / 10 sec off, 16 intervals (8 min)",
+                "timer": {
+                  "type": "tabata",
+                  "work": 20,
+                  "rest": 10,
+                  "intervals": 16
+                },
                 "formatNote": "<strong>Rest 2 minutes, then 8 core and upper moves.</strong> No repeats from Tabata A. Base: knees down. Level up: full versions.",
                 "exercises": [
                   {
@@ -17296,6 +17334,12 @@ window.SITE_DATA = {
                 "name": "Core Tabata: 8 Moves",
                 "rounds": 1,
                 "tempo": "20 sec on / 10 sec off, 16 intervals (8 min)",
+                "timer": {
+                  "type": "tabata",
+                  "work": 20,
+                  "rest": 10,
+                  "intervals": 16
+                },
                 "formatNote": "<strong>Rest 2 minutes, then abs!</strong> 8 different moves, none from Tuesday's Tabatas. Side by side.",
                 "exercises": [
                   {
