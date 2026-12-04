@@ -2490,33 +2490,65 @@ function coachLine(text, style){
 // while a timer runs. The phone voice is only a fallback for a line with no
 // clip yet. tabata.js is untouched and sets its own audio rule when opened.
 const timerVoice = (function(){
-  const clips = {};   // key -> AudioBuffer
-  const raw = {};     // key -> base64 MP3, for the HTML audio fallback
+  const clips = {};   // clip key -> AudioBuffer
+  const raw = {};     // clip key -> base64 MP3, for the HTML audio fallback
   let packPromise = null;
+  // Batch 66: extra takes of a line sit beside it as KEY~<tag><n> (a = anyone,
+  // t = together, p = Pene solo, j = Jenna solo). Each time a line is said, one
+  // take is picked at random, never the same one twice in a row, so the coach
+  // keeps changing her words and her read like a real person.
+  const takes = {};   // base key -> [take keys]
+  const lastTake = {};
   function key(t){ return String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function modeTag(){ return ({ together:'t', pene:'p', jenna:'j' })[typeof trainingMode !== 'undefined' ? trainingMode : 'together'] || 't'; }
   function ctx(){
     if(!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
     return audioCtx;
   }
   function pack(){
     if(!packPromise) packPromise = fetch('timer-voice.json').then(r => r.ok ? r.json() : { clips: {} })
-      .then(j => j.clips || {}).catch(() => { packPromise = null; return {}; });
+      .then(j => {
+        const c = j.clips || {};
+        Object.keys(c).forEach(k => { const i = k.indexOf('~'); if(i > 0) (takes[k.slice(0, i)] = takes[k.slice(0, i)] || []).push(k); });
+        return c;
+      }).catch(() => { packPromise = null; return {}; });
     return packPromise;
   }
-  function load(text){
-    const k = key(text);
+  function candidates(base, p){
+    const tag = modeTag();
+    return [base].concat((takes[base] || []).filter(k => { const t = k.charAt(k.indexOf('~') + 1); return t === 'a' || t === tag; }))
+      .filter(k => p[k]);
+  }
+  function loadKey(k, p){
     if(clips[k]) return Promise.resolve(true);
+    raw[k] = p[k];
+    const bin = atob(p[k]), buf = new Uint8Array(bin.length);
+    for(let i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
+    return new Promise(res => {
+      try{ ctx().decodeAudioData(buf.buffer, b => { clips[k] = b; res(true); }, () => res(false)); }
+      catch(e){ res(false); }
+    });
+  }
+  function load(text){
+    const base = key(text);
     return pack().then(p => {
-      if(!p[k]) return false;
-      raw[k] = p[k];
-      const bin = atob(p[k]), buf = new Uint8Array(bin.length);
-      for(let i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
-      return new Promise(res => {
-        try{ ctx().decodeAudioData(buf.buffer, b => { clips[k] = b; res(true); }, () => res(false)); }
-        catch(e){ res(false); }
-      });
+      const ks = candidates(base, p);
+      if(!ks.length) return false;
+      return Promise.all(ks.map(k => loadKey(k, p))).then(r => r.some(Boolean));
     }).catch(() => false);
   }
+  function pickTake(base){
+    const loaded = [base].concat(takes[base] || []).filter(k => raw[k]);
+    const tag = modeTag();
+    const ok = loaded.filter(k => { if(k === base) return true; const t = k.charAt(k.indexOf('~') + 1); return t === 'a' || t === tag; });
+    if(!ok.length) return null;
+    const pool = ok.length > 1 ? ok.filter(k => k !== lastTake[base]) : ok;
+    const k = pool[Math.floor(Math.random() * pool.length)];
+    lastTake[base] = k;
+    lastPlayed = k;
+    return k;
+  }
+  let lastPlayed = null;   // for tests.html and debugging
   // Every line these steps can say, plus the shared cues.
   function linesFor(steps){
     const out = [];
@@ -2534,10 +2566,11 @@ const timerVoice = (function(){
     wanted = linesFor(steps);
     return Promise.all(wanted.map(load));
   }
-  function ready(){ return wanted.length > 0 && wanted.every(t => clips[key(t)]); }
+  function ready(){ return wanted.length > 0 && wanted.every(t => [key(t)].concat(takes[key(t)] || []).some(k => clips[k])); }
   let playing = null;
   function play(text){
-    const k = key(text);
+    const k = pickTake(key(text));
+    if(!k) return false;
     const a = audioCtx;
     // Engine asleep (phone was locked): an HTML audio element still plays.
     if(raw[k] && (!a || a.state !== 'running')){
@@ -2554,7 +2587,7 @@ const timerVoice = (function(){
       return true;
     }catch(e){ return false; }
   }
-  return { preload, ready, play, linesFor };
+  return { preload, ready, play, linesFor, lastPlayed: () => lastPlayed };
 })();
 
 // Tell the phone our sounds mix with other apps (Spotify keeps playing) while

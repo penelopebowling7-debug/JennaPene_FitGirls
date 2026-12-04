@@ -187,8 +187,29 @@
   // decoded only when a Tabata that needs it is opened.
   let packPromise = null;
   function pack(){
-    if(!packPromise) packPromise = fetch('coach-voice.json').then(r => r.ok ? r.json() : { clips: {} }).then(j => j.clips || {}).catch(() => ({}));
+    if(!packPromise) packPromise = fetch('coach-voice.json').then(r => r.ok ? r.json() : { clips: {} }).then(j => {
+      const c = j.clips || {};
+      Object.keys(c).forEach(k => { const i = k.indexOf('~'); if(i > 0) (takes[k.slice(0, i)] = takes[k.slice(0, i)] || []).push(k); });
+      return c;
+    }).catch(() => ({}));
     return packPromise;
+  }
+  // Batch 66: extra takes of each line sit beside it as KEY~<tag><n> (a = anyone,
+  // t = together, p = Pene solo, j = Jenna solo). One is picked at random each
+  // time, never the same twice in a row, so the coach keeps it fresh.
+  const takes = {}, lastTake = {};
+  function modeTag(){ return ({ together:'t', pene:'p', jenna:'j' })[typeof trainingMode !== 'undefined' ? trainingMode : 'together'] || 't'; }
+  function takesFor(base){
+    const tag = modeTag();
+    return (takes[base] || []).filter(k => { const t = k.charAt(k.indexOf('~') + 1); return t === 'a' || t === tag; });
+  }
+  function pickTake(base){
+    const ok = [base].concat(takesFor(base)).filter(k => clips[k] || raw[k]);
+    if(ok.length < 2) return base;
+    const pool = ok.filter(k => k !== lastTake[base]);
+    const k = pool[Math.floor(Math.random() * pool.length)];
+    lastTake[base] = k;
+    return k;
   }
   function loadClip(key){
     if(key in clips) return Promise.resolve(clips[key]);
@@ -209,11 +230,12 @@
       ['ready_', 'go_', 'half_', 'last_', 'next_'].forEach(pfx => keys.push(pfx + sl));
     });
     lastKeys = [...new Set(keys)];
-    return Promise.all(lastKeys.map(loadClip));
+    return Promise.all(lastKeys.map(k => loadClip(k).then(r => pack().then(() => Promise.all(takesFor(k).map(loadClip))).then(() => r))));
   }
   let lastKeys = [];
   function clipsReady(){ return lastKeys.filter(k => clips[k]).length; }
   function playClip(key){
+    key = pickTake(key);
     const b = clips[key];
     if(audioCtx && audioCtx.state !== 'running' && raw[key]){
       try{ const el2 = new Audio('data:audio/mpeg;base64,' + raw[key]); el2.play().catch(() => {}); return true; }catch(e){}
