@@ -1965,6 +1965,7 @@ function renderMain(){
         : t.type === 'emom' ? '⏱ Start EMOM: ' + (t.minutes || n * 2) + ' minutes, a new move every minute'
         : t.type === 'amrap' ? '♾ Start AMRAP: ' + (t.minutes || 8) + ' minutes, as many rounds as you can'
         : t.type === 'race' ? '🏁 Start Race Clock'
+        : t.type === 'rotation' ? '▶ Start Rotation Timer: ' + n + ' stations, ' + t.work + 's each' + (isSolo() ? ' (solo version)' : ', both working')
         : t.type === 'pairs' ? '▶ Start Pairs Timer: ' + Math.ceil(n / 2) + ' station pairs, ' + t.turn + 's turns' + (isSolo() ? ' (solo version)' : ', both working')
         : '▶ Start Partner Timer: ' + n + ' exercise' + (n === 1 ? '' : 's') + ', ' + t.turn + 's turns' + (isSolo() ? ' (solo version)' : '');
       if(t.type === 'tabata'){
@@ -2336,6 +2337,35 @@ function buildSpecialSteps(block){
           phaseLabel:'Round rest', label:'Big rest before the next round', say:'Round done! Big rest. ' + t.betweenRounds + ' seconds.' });
       }
     });
+    return steps;
+  }
+  // Batch 68: block.timer = { type:'rotation', work:40, move:20, betweenRounds:45 }
+  //   Station rotation: both work at the same time. Pene starts on station 1,
+  //   Jenna one station ahead (t.offset, default 1), and you rotate forward.
+  //   Solo, it's simply station 1 to the last.
+  if(t.type === 'rotation'){
+    const n = exs.length, off = t.offset || 1;
+    for(let si = 0; si < n; si++){
+      const A = exs[si], B = exs[(si + off) % n], isLast = si === n - 1;
+      if(isSolo()){
+        steps.push({ kind:'work', seconds:t.work, exName:A.name, exIndex:si, isFirst:si === 0,
+          phaseLabel:'Station ' + (si + 1) + ' of ' + n, label:A.name, say:(si === 0 ? "Let's go! " : '') + A.name + '. Go!' });
+      } else {
+        steps.push({ kind:'work', seconds:t.work, exName:A.name, exIndex:si, isFirst:si === 0,
+          phaseLabel:'Rotation ' + (si + 1) + ' of ' + n + ', both working',
+          label:'Pene: ' + A.name + '  |  Jenna: ' + B.name,
+          say:(si === 0 ? "Let's go! " : '') + 'Pene, ' + A.name + '. Jenna, ' + B.name + '. Go!' });
+      }
+      if(!isLast){
+        const nA = exs[si + 1], nB = exs[(si + 1 + off) % n];
+        steps.push({ kind:'rest', seconds:t.move, exIndex:si, finishedExName:A.name, nextExName:nA.name,
+          phaseLabel:'Rotate', label: isSolo() ? 'Move to: ' + nA.name : 'Pene → ' + nA.name + '  |  Jenna → ' + nB.name,
+          say: isSolo() ? 'Rotate! ' + nA.name + ' next.' : 'Rotate! Shake it out and move to your next station.' });
+      } else if(t.betweenRounds){
+        steps.push({ kind:'rest', seconds:t.betweenRounds, exIndex:si, finishedExName:A.name, isBetweenRounds:true,
+          phaseLabel:'Round rest', label:'Big rest before the next round', say:'Round done! Big rest. ' + t.betweenRounds + ' seconds.' });
+      }
+    }
     return steps;
   }
   // Batch 67: block.timer = { type:'pairs', turn:45, swap:15, betweenRounds:60 }

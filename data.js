@@ -16167,8 +16167,8 @@ window.SITE_DATA = {
             "id": "mon",
             "label": "Monday",
             "title": "Upper Strength + EMOM",
-            "estTime": "45 to 50 min",
-            "note": "<strong>Step up week, if you earned it:</strong> finished every Week 26 session and hit the Level up reps? Take the heavier option on the cards today. Missed a session or two? Stay on last week's weights, no shame, that's how progress stays steady. <strong>Two levels on every card:</strong> <strong>Base</strong> is the starting point, <strong>Level up</strong> is the harder version. Pick yours each set. <strong>New today:</strong> Beast Pairs. All the bar and cable work is done in one section, both working at once, so you move faster and the Beast is free for Matt afterwards. Standing press is back and the EMOM is 12 minutes.",
+            "estTime": "50 to 55 min",
+            "note": "<strong>Step up week, if you earned it:</strong> finished every Week 26 session and hit the Level up reps? Take the heavier option on the cards today. Missed a session or two? Stay on last week's weights, no shame, that's how progress stays steady. <strong>Two levels on every card:</strong> <strong>Base</strong> is the starting point, <strong>Level up</strong> is the harder version. Pick yours each set. <strong>New today:</strong> all the Beast work comes first, both working at once: a 4 station bar rotation, then the cables. Then the Beast is free for Matt. Standing press is back and the EMOM is 12 minutes.",
             "warmup": [
               {
                 "name": "Jumping Jacks",
@@ -16208,62 +16208,115 @@ window.SITE_DATA = {
             ],
             "blocks": [
               {
-                "name": "Beast Pairs: Bars + Cables",
+                "name": "Beast Bars: 4 Station Rotation",
                 "rounds": 3,
-                "tempo": "45 sec turns, 15 sec swap, 60 sec rest between rounds",
+                "tempo": "40 sec work, 20 sec rotate, 45 sec rest between rounds",
                 "timer": {
-                  "type": "pairs",
-                  "turn": 45,
-                  "swap": 15,
-                  "betweenRounds": 60
+                  "type": "rotation",
+                  "work": 40,
+                  "move": 20,
+                  "betweenRounds": 45
                 },
-                "formatNote": "<strong>All the Beast work in one hit, both working at once.</strong> Pair 1: one of you on the dip bar (triceps) while the other does negative pull ups then a dead hang. Swap stations. Pair 2: one on the lat pulldown while the other does rope face pulls on the side pulley. Swap. That's one round. Three rounds and the Beast is free for Matt.",
+                "formatNote": "<strong>Four stations, you both work at once.</strong> Pene starts on Station 1 (Dip Hold), Jenna starts on Station 2 (Dead Hang). When the timer says rotate, move to the next station (Jenna goes from 4 back round to 1). The stations alternate dip bar, pull up bar, dip bar, pull up bar, so you never need the same bar and your triceps rest while your grip works. <strong>Not every second of the 40 is work:</strong> do your reps or seconds, then rest until the rotate call.",
                 "exercises": [
                   {
-                    "name": "Dip Bar Triceps",
-                    "qty": "3 rounds · Base: 15 sec support hold, then 2 slow negative dips · Level up: 3 negative dips over 4 sec, then hold to the end of the turn",
+                    "name": "Dip Hold",
+                    "qty": "3 rounds · Base: 20 sec, feet off · Level up: 30 sec, feet off · Goal: 30 sec in one go",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=negative%20tricep%20dips%20dip%20bar%20beginner",
+                    "video": "https://www.youtube.com/results?search_query=dip%20support%20hold%20beginner",
                     "videoKnown": false,
-                    "station": "Dip bar attachment · stepping block underneath",
+                    "station": "Station 1 · Dip bar · stepping block underneath",
                     "setup": [
                       "Clip the dip bar attachment on and check it is locked in.",
-                      "Put the stepping block underneath so you can step up into the top position."
+                      "Stepping block underneath so you can step up to the top."
                     ],
                     "steps": [
-                      "Step up and press yourself to straight arms, hands beside your hips, shoulders pushed down away from your ears.",
-                      "Triceps version: stay upright with your elbows pointing straight back, not out to the sides.",
-                      "Negative dip: lower yourself slowly, counting 3 to 4 seconds, until your elbows are about 90 degrees. Step back onto the block, step up to the top, repeat.",
-                      "Fill the rest of your turn with a support hold at the top."
+                      "Step up and press to straight arms, hands beside your hips.",
+                      "Push the bars down hard so your shoulders sit low, far from your ears. Chest proud, legs squeezed together.",
+                      "Hold still. If you need to, step down, shake out, and step back up until you've banked your seconds."
                     ],
-                    "watch": "shoulders shrugging up to your ears or elbows flaring. Step down early rather than sink into your shoulders.",
+                    "watch": "shoulders shrugging up to your ears. That is the moment to step down.",
                     "variants": [
-                      "Toes resting on the block, hold only",
-                      "Feet off, 2 negatives over 3 sec",
-                      "3 negatives over 4 sec, 20 sec hold to finish"
+                      "Toes resting on the block, 20 sec",
+                      "Feet off, 20 sec",
+                      "Feet off, 30 sec in one go"
                     ],
-                    "buddy": "Negative Pull Ups and Dead Hang"
+                    "buddy": "Dead Hang"
                   },
                   {
-                    "name": "Negative Pull Ups and Dead Hang",
-                    "qty": "3 rounds · Base: 2 negatives over 3 sec, then dead hang · Level up: 3 negatives over 5 sec, then dead hang",
+                    "name": "Dead Hang",
+                    "qty": "3 rounds · Base: 25 sec · Level up: 40 sec · Goal: 60 sec in one go",
+                    "weight": "Bodyweight",
+                    "video": "https://www.youtube.com/results?search_query=dead%20hang%20beginner",
+                    "videoKnown": false,
+                    "station": "Station 2 · Pull up bar · flat bench underneath",
+                    "steps": [
+                      "Step up on the bench and grab the bar a little wider than your shoulders, palms facing away.",
+                      "Step off and hang with straight arms. Gently draw your shoulders down away from your ears.",
+                      "Breathe and hold. Step back onto the bench before your grip gives out, then go again if you've got seconds left."
+                    ],
+                    "watch": "shrugging up to your ears. Shoulders down, neck long.",
+                    "variants": [
+                      "Feet lightly on the bench, 25 sec",
+                      "Full hang, 25 to 30 sec",
+                      "Full hang, 40 sec"
+                    ],
+                    "buddy": "Tricep Dips"
+                  },
+                  {
+                    "name": "Tricep Dips",
+                    "qty": "3 rounds · Base: 3 negatives, 3 sec down · Level up: 4 negatives, 5 sec down (start with a full dip if you have one) · Goal: your first full dip, then 3 to 5",
+                    "weight": "Bodyweight",
+                    "video": "https://www.youtube.com/results?search_query=negative%20dips%20dip%20bar%20beginner",
+                    "videoKnown": false,
+                    "station": "Station 3 · Dip bar · stepping block underneath",
+                    "steps": [
+                      "Step up to the top of the dip, arms straight, shoulders down.",
+                      "Triceps version: stay upright, elbows point straight back, not out to the sides.",
+                      "Lower slowly, counting out loud, until your elbows are about 90 degrees. Step back onto the block, step up to the top, repeat."
+                    ],
+                    "watch": "elbows flaring or shoulders rolling forward at the bottom. Stop shallower rather than sink into your shoulders.",
+                    "variants": [
+                      "Toes on the block for help, 3 sec down",
+                      "Feet off, 3 sec down",
+                      "Feet off, 5 sec down, or a full dip first"
+                    ],
+                    "buddy": "Negative Pull Ups"
+                  },
+                  {
+                    "name": "Negative Pull Ups",
+                    "qty": "3 rounds · Base: 3 negatives, 3 sec down · Level up: 4 negatives, 5 sec down · Goal: 5 sec down every rep, then your first pull up",
                     "weight": "Bodyweight",
                     "video": "https://www.youtube.com/results?search_query=negative%20pull%20up%20beginner",
                     "videoKnown": false,
-                    "station": "Pull up bar · flat bench underneath to step up (the stepping block is at the dip bar)",
+                    "station": "Station 4 · Pull up bar · flat bench underneath",
                     "steps": [
-                      "Stand on the block and jump or step up so your chin is over the bar.",
-                      "Lower yourself as slowly as you can, counting 3 to 5 seconds, until your arms are straight. Step back onto the block and reset.",
-                      "After your negatives, use the rest of the turn for a dead hang: straight arms, shoulders gently pulled down, breathe."
+                      "Stand on the bench and jump or step up so your chin is over the bar.",
+                      "Lower yourself as slowly as you can, counting out loud, until your arms are straight.",
+                      "Step back onto the bench and reset. Quality beats quantity."
                     ],
-                    "watch": "dropping fast at the bottom of the negative, or shrugging into your ears on the hang.",
+                    "watch": "dropping fast at the bottom. Stop the set when you can't control the lowering.",
                     "variants": [
-                      "2 negatives, 3 sec lower, short hang",
-                      "3 negatives, 3 to 5 sec lower",
-                      "3 negatives, 5 sec lower, hang to the end"
+                      "3 reps, 3 sec down",
+                      "3 reps, 4 sec down",
+                      "4 reps, 5 sec down"
                     ],
-                    "buddy": "Dip Bar Triceps"
-                  },
+                    "buddy": "Dip Hold"
+                  }
+                ]
+              },
+              {
+                "name": "Beast Cables: Pulldown + Face Pull",
+                "rounds": 3,
+                "tempo": "40 sec turns, 20 sec swap, 30 sec rest between rounds",
+                "timer": {
+                  "type": "pairs",
+                  "turn": 40,
+                  "swap": 20,
+                  "betweenRounds": 30
+                },
+                "formatNote": "<strong>Straight after the bars, both working.</strong> One on the lat pulldown, one on rope face pulls (side pulley at head height), then swap. Three rounds and the Beast is all Matt's.",
+                "exercises": [
                   {
                     "name": "Lat Pulldown",
                     "qty": "3 rounds · Base: 10 on your Week 26 pin · Level up: 10 at one pin up",

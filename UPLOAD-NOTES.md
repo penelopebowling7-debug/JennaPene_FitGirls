@@ -2,6 +2,11 @@
 
 Drop these files into the repo root, replacing the existing ones (22 files as of Batch 28, still 22 in Batch 37, including the icon PNGs, tabata.js and coach-voice.json).
 
+## Batch 68 (7 Dec): Week 27 Monday, 4 station bar rotation
+- **data.js** — Beast Pairs split into **Beast Bars: 4 Station Rotation** (Dip Hold, Dead Hang, Tricep Dips, Negative Pull Ups; 3 rounds, 40 sec work, 20 sec rotate, 45 sec round rest; Pene starts Station 1, Jenna Station 2) and **Beast Cables: Pulldown + Face Pull** (pairs, 3 rounds, 40/20, 30 sec round rest). Each bar card has Base, Level up and a Goal number.
+- **tracker.html** — new `rotation` timer type (both work at once, Jenna one station ahead).
+- **timer-voice.json** — 11 new lines plus Week 27 takes. **sw.js** — pj-fitness-v52.
+
 ## Batch 67 (6 Dec): Week 27 Monday, Beast Pairs
 - **data.js** — Week 27 Monday reworked so all the Beast work happens in one section and it's free for Matt afterwards. New **Beast Pairs: Bars + Cables** (3 rounds, 45 sec turns, 15 sec swap): Pair 1 is Dip Bar Triceps (hold + negative dips) alongside Negative Pull Ups and Dead Hang, Pair 2 is Lat Pulldown alongside Rope Face Pull. Both work at the same time, then swap stations. Removed: Skills Lab, Lat Tower (straight arm pulldown and scapular pull ups dropped), Bench Arms (preacher curl and bench dips). EZ Bar Bicep Curl added to Station 2. Cooldown lat stretch moved off the Smith bar to a doorframe.
 - **tracker.html** — new `pairs` timer type: together, Pene does move A while Jenna does move B, then swap; solo, it's A then B.
