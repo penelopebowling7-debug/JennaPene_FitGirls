@@ -16167,8 +16167,8 @@ window.SITE_DATA = {
             "id": "mon",
             "label": "Monday",
             "title": "Upper Strength + EMOM",
-            "estTime": "50 to 55 min",
-            "note": "<strong>Step up week, if you earned it:</strong> finished every Week 26 session and hit the Level up reps? Take the heavier option on the cards today. Missed a session or two? Stay on last week's weights, no shame, that's how progress stays steady. <strong>Two levels on every card:</strong> <strong>Base</strong> is the starting point, <strong>Level up</strong> is the harder version. Pick yours each set. <strong>Back this week:</strong> straight arm pulldowns, standing press, and a longer 12 minute EMOM.",
+            "estTime": "45 to 50 min",
+            "note": "<strong>Step up week, if you earned it:</strong> finished every Week 26 session and hit the Level up reps? Take the heavier option on the cards today. Missed a session or two? Stay on last week's weights, no shame, that's how progress stays steady. <strong>Two levels on every card:</strong> <strong>Base</strong> is the starting point, <strong>Level up</strong> is the harder version. Pick yours each set. <strong>New today:</strong> Beast Pairs. All the bar and cable work is done in one section, both working at once, so you move faster and the Beast is free for Matt afterwards. Standing press is back and the EMOM is 12 minutes.",
             "warmup": [
               {
                 "name": "Jumping Jacks",
@@ -16208,22 +16208,22 @@ window.SITE_DATA = {
             ],
             "blocks": [
               {
-                "name": "Skills Lab: Negatives",
-                "rounds": 2,
-                "tempo": "20 sec turns, 20 sec swap, 60 sec rest between rounds",
+                "name": "Beast Pairs: Bars + Cables",
+                "rounds": 3,
+                "tempo": "45 sec turns, 15 sec swap, 60 sec rest between rounds",
                 "timer": {
-                  "type": "partner",
-                  "turn": 20,
-                  "swap": 20,
+                  "type": "pairs",
+                  "turn": 45,
+                  "swap": 15,
                   "betweenRounds": 60
                 },
-                "formatNote": "<strong>Step up the negatives.</strong> Base is now last week's Level up. Slower is stronger: count the seconds out loud.",
+                "formatNote": "<strong>All the Beast work in one hit, both working at once.</strong> Pair 1: one of you on the dip bar (triceps) while the other does negative pull ups then a dead hang. Swap stations. Pair 2: one on the lat pulldown while the other does rope face pulls on the side pulley. Swap. That's one round. Three rounds and the Beast is free for Matt.",
                 "exercises": [
                   {
-                    "name": "Dip Support Hold",
-                    "qty": "2 rounds · Base: 2 slow negative dips · Level up: 3 negatives, lower over 4 sec",
+                    "name": "Dip Bar Triceps",
+                    "qty": "3 rounds · Base: 15 sec support hold, then 2 slow negative dips · Level up: 3 negative dips over 4 sec, then hold to the end of the turn",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=dip%20support%20hold%20beginner",
+                    "video": "https://www.youtube.com/results?search_query=negative%20tricep%20dips%20dip%20bar%20beginner",
                     "videoKnown": false,
                     "station": "Dip bar attachment · stepping block underneath",
                     "setup": [
@@ -16231,72 +16231,39 @@ window.SITE_DATA = {
                       "Put the stepping block underneath so you can step up into the top position."
                     ],
                     "steps": [
-                      "Step up and press yourself up so your arms are straight, hands on the bars beside your hips.",
-                      "Push the bars down hard so your shoulders sit low, far away from your ears. Chest proud.",
-                      "Squeeze your legs together and hold still. Step back down onto the block when time is up or your shoulders creep up."
+                      "Step up and press yourself to straight arms, hands beside your hips, shoulders pushed down away from your ears.",
+                      "Triceps version: stay upright with your elbows pointing straight back, not out to the sides.",
+                      "Negative dip: lower yourself slowly, counting 3 to 4 seconds, until your elbows are about 90 degrees. Step back onto the block, step up to the top, repeat.",
+                      "Fill the rest of your turn with a support hold at the top."
                     ],
-                    "watch": "shoulders shrugging up to your ears. That is the signal to step down, even if time is not up.",
+                    "watch": "shoulders shrugging up to your ears or elbows flaring. Step down early rather than sink into your shoulders.",
                     "variants": [
-                      "Toes resting on the block, 10 to 15 sec",
-                      "Feet off, 15 to 20 sec",
-                      "Feet off, 30 sec, slow 3 sec lower to finish"
+                      "Toes resting on the block, hold only",
+                      "Feet off, 2 negatives over 3 sec",
+                      "3 negatives over 4 sec, 20 sec hold to finish"
                     ],
-                    "buddy": "time it, watch the shoulders stay low"
+                    "buddy": "Negative Pull Ups and Dead Hang"
                   },
                   {
+                    "name": "Negative Pull Ups and Dead Hang",
+                    "qty": "3 rounds · Base: 2 negatives over 3 sec, then dead hang · Level up: 3 negatives over 5 sec, then dead hang",
+                    "weight": "Bodyweight",
                     "video": "https://www.youtube.com/results?search_query=negative%20pull%20up%20beginner",
                     "videoKnown": false,
-                    "name": "Negative Pull Ups",
-                    "qty": "2 rounds · Base: 2 negatives over 3 sec · Level up: 3 negatives over 5 sec",
-                    "weight": "Bodyweight",
-                    "station": "Pull up bar · stepping block underneath",
+                    "station": "Pull up bar · flat bench underneath to step up (the stepping block is at the dip bar)",
                     "steps": [
                       "Stand on the block and jump or step up so your chin is over the bar.",
-                      "Lower yourself as slowly as you can, counting 3 to 5 seconds, until your arms are straight.",
-                      "Step back onto the block and reset. Quality beats quantity."
+                      "Lower yourself as slowly as you can, counting 3 to 5 seconds, until your arms are straight. Step back onto the block and reset.",
+                      "After your negatives, use the rest of the turn for a dead hang: straight arms, shoulders gently pulled down, breathe."
                     ],
-                    "watch": "dropping fast at the bottom. Stop the set when you can't control the lowering.",
+                    "watch": "dropping fast at the bottom of the negative, or shrugging into your ears on the hang.",
                     "variants": [
-                      "2 reps, 3 sec lower",
-                      "3 reps, 3 to 5 sec lower",
-                      "5 sec lower"
+                      "2 negatives, 3 sec lower, short hang",
+                      "3 negatives, 3 to 5 sec lower",
+                      "3 negatives, 5 sec lower, hang to the end"
                     ],
-                    "buddy": "spot at the waist"
+                    "buddy": "Dip Bar Triceps"
                   },
-                  {
-                    "video": "https://www.youtube.com/results?search_query=scapular%20pull%20up%20beginner",
-                    "videoKnown": false,
-                    "name": "Scapular Pull Ups",
-                    "qty": "2 rounds · Base: 8 · Level up: 12",
-                    "weight": "Bodyweight",
-                    "station": "Pull up bar · stepping block underneath",
-                    "steps": [
-                      "Hang from the bar with straight arms.",
-                      "Keeping your arms straight, pull your shoulder blades down and together. Your body rises an inch or two.",
-                      "Lower slowly back to a full hang. That is one rep."
-                    ],
-                    "watch": "bending the elbows. This move is all shoulder blades.",
-                    "variants": [
-                      "Feet lightly on the block",
-                      "Full hang, 6 to 8 reps",
-                      "2 sec hold at the top"
-                    ],
-                    "buddy": "Hollow hold, low back pressed down"
-                  }
-                ]
-              },
-              {
-                "name": "Station 1: Lat Tower",
-                "rounds": 3,
-                "tempo": "40 sec turns, 20 sec swap, 60 sec rest between rounds",
-                "timer": {
-                  "type": "partner",
-                  "turn": 40,
-                  "swap": 20,
-                  "betweenRounds": 60
-                },
-                "formatNote": "<strong>Pulldown, then the straight arm pulldown is back</strong> (swap the bar for the rope). Level up: one pin heavier on the pulldown.",
-                "exercises": [
                   {
                     "name": "Lat Pulldown",
                     "qty": "3 rounds · Base: 10 on your Week 26 pin · Level up: 10 at one pin up",
@@ -16320,35 +16287,39 @@ window.SITE_DATA = {
                       "One pin up, 8 reps",
                       "One pin up, 10 reps"
                     ],
-                    "buddy": "Dead Bug, slow and controlled"
+                    "buddy": "Rope Face Pull"
                   },
                   {
-                    "name": "Rope Straight Arm Pulldown",
-                    "videoKnown": false,
+                    "name": "Rope Face Pull",
+                    "qty": "3 rounds · Base: 12 · Level up: 15, 2 sec squeeze",
                     "weight": "Lightest pin",
-                    "video": "https://www.youtube.com/results?search_query=cable%20rope%20straight%20arm%20pulldown%20form",
-                    "station": "Overhead lat pulley · rope attachment",
-                    "steps": [
-                      "Clip the rope on the overhead pulley. Stand facing it, step back, hinge forward slightly.",
-                      "Arms long, pull the rope down in an arc to your thighs, keeping your elbows almost straight.",
-                      "Squeeze your lats at the bottom, then let it rise slowly."
+                    "video": "https://www.youtube.com/results?search_query=cable%20face%20pull%20rope%20form",
+                    "videoKnown": false,
+                    "station": "Side pulley at head height · rope",
+                    "setup": [
+                      "Pull the pop pin and slide the side pulley up to forehead height.",
+                      "Clip the rope on. Lightest pin to start."
                     ],
-                    "watch": "bending the elbows into a row. This is the straight arm strength rings and handstands need.",
+                    "steps": [
+                      "Hold the rope with thumbs pointing back at you, arms out straight, step back so the stack lifts.",
+                      "Pull the rope towards your face, splitting the ends apart beside your ears. Elbows stay high.",
+                      "Squeeze between your shoulder blades for a second, then return slowly."
+                    ],
+                    "watch": "shrugging or leaning back. Shoulders down, neck long, ribs down.",
                     "variants": [
                       "Lightest pin",
                       "One pin up",
-                      "Two pins up"
+                      "One pin up, 2 sec squeeze"
                     ],
-                    "qty": "3 rounds · Base: 12 · Level up: 15",
-                    "buddy": "Bird dog, slow, opposite arm and leg"
+                    "buddy": "Lat Pulldown"
                   }
                 ]
               },
               {
-                "name": "Station 2: Press, Row, Push",
+                "name": "Station 2: Press, Row, Push, Curl",
                 "rounds": 3,
                 "tempo": "10 reps, 40 sec rest between exercises, 75 sec rest between rounds",
-                "formatNote": "<strong>Double progression day.</strong> Hit 12 clean reps on every set of the bench and seated press in Week 26? Level up is the next dumbbell size today.",
+                "formatNote": "<strong>Double progression day.</strong> Hit 12 clean reps on every set of the bench and seated press in Week 26? Level up is the next dumbbell size today. <strong>One EZ bar:</strong> take turns on the curls, your partner's set is your rest.",
                 "exercises": [
                   {
                     "name": "Standing Dumbbell Shoulder Press",
@@ -16411,72 +16382,28 @@ window.SITE_DATA = {
                       "Full push ups to form fail, rest on knees",
                       "All full, 3 sec lower"
                     ]
-                  }
-                ]
-              },
-              {
-                "name": "Station 3: Bench Arms",
-                "rounds": 2,
-                "tempo": "40 sec turns, 20 sec swap, 60 sec rest between rounds",
-                "timer": {
-                  "type": "partner",
-                  "turn": 40,
-                  "swap": 20,
-                  "betweenRounds": 60
-                },
-                "formatNote": "<strong>Arms step up.</strong> Level up on the preacher curl: add the 2.5 kg plates. Dips: legs straight, or feet up on the step.",
-                "exercises": [
+                  },
                   {
-                    "name": "EZ Bar Preacher Curl",
-                    "qty": "2 rounds · Base: 12 with the bar alone · Level up: 8 to 10 with 2.5 kg plates each side",
+                    "name": "EZ Bar Bicep Curl",
+                    "qty": "3 rounds · Base: 10 with the bar alone · Level up: 10 with 2.5 kg plates each side",
                     "weight": "EZ bar alone (~13 kg), no plates",
-                    "video": "https://www.youtube.com/results?search_query=ez%20bar%20preacher%20curl%20form",
+                    "video": "https://www.youtube.com/results?search_query=ez%20bar%20bicep%20curl%20form",
                     "videoKnown": false,
-                    "weightFor": {
-                      "pene": "EZ bar + 2.5 kg plates each side (~18 kg total)",
-                      "jenna": "EZ bar alone (~13 kg), no plates"
-                    },
-                    "station": "Bench · preacher curl pad · EZ bar",
-                    "setup": [
-                      "Fit the preacher pad to the bench and set the seat so your armpits sit snug on top of the pad.",
-                      "Load nothing on the EZ bar for the first round. Preacher curls feel much heavier than standing curls."
-                    ],
                     "steps": [
-                      "Sit with the backs of your arms flat on the pad, holding the EZ bar on the angled grips, palms up.",
-                      "Curl the bar up towards your chin, keeping your arms on the pad.",
-                      "Lower slowly until your arms are almost straight. Stop just short of locking out."
+                      "Stand tall, hold the EZ bar on the angled grips, palms up, elbows by your sides.",
+                      "Curl the bar up to your shoulders without swinging.",
+                      "Lower slowly over 2 to 3 seconds."
                     ],
-                    "watch": "lifting your elbows off the pad or dropping the bar fast at the bottom. Slow and controlled protects the elbows.",
+                    "watch": "swinging your hips to lift it. Elbows stay pinned.",
                     "variants": [
                       "8 reps",
                       "10 reps",
                       "12 reps, 3 sec lower"
                     ],
-                    "buddy": "Hammer Curls, 5 kg dumbbells"
-                  },
-                  {
-                    "name": "Bench Tricep Dips",
-                    "qty": "2 rounds · Base: 12, knees bent · Level up: 10, legs straight, heels on the step",
-                    "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=bench%20tricep%20dips%20form",
-                    "videoKnown": false,
-                    "station": "Bench, set flat",
-                    "setup": [
-                      "Set the bench flat and make sure it is steady.",
-                      "Sit on the long edge, hands beside your hips, fingers pointing forward."
-                    ],
-                    "steps": [
-                      "Slide your bottom off the bench, arms straight, feet on the floor.",
-                      "Bend your elbows straight back to about 90 degrees, lowering your hips towards the floor.",
-                      "Press back up until your arms are straight."
-                    ],
-                    "watch": "shoulders creeping up to your ears or elbows flaring out. Keep your chest proud and bottom close to the bench.",
-                    "variants": [
-                      "Knees bent, feet close",
-                      "Knees bent, feet further out",
-                      "Legs straight"
-                    ],
-                    "buddy": "Plank Shoulder Taps"
+                    "weightFor": {
+                      "pene": "EZ bar + 2.5 kg plates each side (~18 kg total)",
+                      "jenna": "EZ bar alone (~13 kg), no plates"
+                    }
                   }
                 ]
               },
@@ -16614,10 +16541,10 @@ window.SITE_DATA = {
                 "videoKnown": false
               },
               {
-                "name": "Lat Stretch on the Smith Bar",
+                "name": "Lat Stretch on a Doorframe",
                 "qty": "30 sec each side",
                 "weight": "",
-                "video": "https://www.youtube.com/results?search_query=lat%20stretch%20holding%20bar",
+                "video": "https://www.youtube.com/results?search_query=doorframe%20lat%20stretch",
                 "videoKnown": false
               },
               {

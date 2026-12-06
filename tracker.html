@@ -1965,6 +1965,7 @@ function renderMain(){
         : t.type === 'emom' ? '⏱ Start EMOM: ' + (t.minutes || n * 2) + ' minutes, a new move every minute'
         : t.type === 'amrap' ? '♾ Start AMRAP: ' + (t.minutes || 8) + ' minutes, as many rounds as you can'
         : t.type === 'race' ? '🏁 Start Race Clock'
+        : t.type === 'pairs' ? '▶ Start Pairs Timer: ' + Math.ceil(n / 2) + ' station pairs, ' + t.turn + 's turns' + (isSolo() ? ' (solo version)' : ', both working')
         : '▶ Start Partner Timer: ' + n + ' exercise' + (n === 1 ? '' : 's') + ', ' + t.turn + 's turns' + (isSolo() ? ' (solo version)' : '');
       if(t.type === 'tabata'){
         roundBtn.classList.add('tabata-btn');
@@ -2335,6 +2336,45 @@ function buildSpecialSteps(block){
           phaseLabel:'Round rest', label:'Big rest before the next round', say:'Round done! Big rest. ' + t.betweenRounds + ' seconds.' });
       }
     });
+    return steps;
+  }
+  // Batch 67: block.timer = { type:'pairs', turn:45, swap:15, betweenRounds:60 }
+  //   "Station pairs": exercises are listed in pairs (1+2, 3+4...). Together,
+  //   Pene does the first move of the pair while Jenna does the second at the
+  //   same time, then they swap stations. Solo, it's simply move A then move B.
+  if(t.type === 'pairs'){
+    const nPairs = Math.ceil(exs.length / 2);
+    for(let pi = 0; pi < nPairs; pi++){
+      const ia = pi * 2, ib = Math.min(pi * 2 + 1, exs.length - 1);
+      const A = exs[ia], B = exs[ib], isLastPair = pi === nPairs - 1;
+      if(isSolo()){
+        steps.push({ kind:'work', seconds:t.turn, exName:A.name, exIndex:ia, isFirst:pi === 0,
+          phaseLabel:'Pair ' + (pi + 1) + ', station 1', label:A.name, say:(pi === 0 ? "Let's go! " : '') + A.name + '. Go!' });
+        steps.push({ kind:'rest', seconds:t.swap, exIndex:ia, finishedExName:A.name, nextExName:B.name,
+          phaseLabel:'Swap', label:'Move to: ' + B.name, say:'Swap stations! ' + B.name + ' next.' });
+        steps.push({ kind:'work', seconds:t.turn, exName:B.name, exIndex:ib,
+          phaseLabel:'Pair ' + (pi + 1) + ', station 2', label:B.name, say:B.name + '. Go!' });
+      } else {
+        steps.push({ kind:'work', seconds:t.turn, exName:A.name, exIndex:ia, isFirst:pi === 0,
+          phaseLabel:'Pair ' + (pi + 1) + ', both working',
+          label:'Pene: ' + A.name + '  |  Jenna: ' + B.name,
+          say:(pi === 0 ? "Let's go! " : '') + 'Pene, ' + A.name + '. Jenna, ' + B.name + '. Go!' });
+        steps.push({ kind:'rest', seconds:t.swap, exIndex:ia, finishedExName:A.name, nextExName:B.name,
+          phaseLabel:'Swap stations', label:'Pene → ' + B.name + '  |  Jenna → ' + A.name, say:'Swap stations!' });
+        steps.push({ kind:'work', seconds:t.turn, exName:B.name, exIndex:ib,
+          phaseLabel:'Pair ' + (pi + 1) + ', swapped',
+          label:'Pene: ' + B.name + '  |  Jenna: ' + A.name,
+          say:'Pene, ' + B.name + '. Jenna, ' + A.name + '. Go!' });
+      }
+      if(!isLastPair){
+        const C = exs[ia + 2], D = exs[Math.min(ia + 3, exs.length - 1)];
+        steps.push({ kind:'rest', seconds:t.swap, exIndex:ib, finishedExName:B.name, nextExName:C.name,
+          phaseLabel:'Change over', label:'Next pair: ' + C.name + ' + ' + D.name, say:'Nice! Next pair, ' + C.name + ' and ' + D.name + '.' });
+      } else if(t.betweenRounds){
+        steps.push({ kind:'rest', seconds:t.betweenRounds, exIndex:ib, finishedExName:B.name, isBetweenRounds:true,
+          phaseLabel:'Round rest', label:'Big rest before the next round', say:'Round done! Big rest. ' + t.betweenRounds + ' seconds.' });
+      }
+    }
     return steps;
   }
   // Batch 43: EMOM, AMRAP and Race formats.
