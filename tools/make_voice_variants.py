@@ -23,16 +23,16 @@ only records what is missing.
 """
 import json, sys, os, re, base64, subprocess, tempfile, random, time
 
-PENNY = ['Penny', 'Penny', 'Penny', 'Penelope']
-JEN = ['Jay Dog', 'Jay Dog', 'Jen', 'Jay Dog']
-BOTH = ['ladies', 'girls', 'Penny and Jay Dog', 'FitGirls']
+PENNY = ['Penny', 'Penny', 'Pen', 'Penny', 'Penelope']  # Batch 69: mostly Penny, some Pen and Penelope
+JEN = ['Jenna', 'Jenna', 'Jenna', 'Jay Dog', 'Jen']  # Batch 69: mostly Jenna, Jay Dog only now and then
+BOTH = ['ladies', 'girls', 'Penny and Jenna', 'FitGirls', 'Pen and Jenna']
 HYPE = ["Let's go!", "You've got this!", 'Strong and steady!', 'Make it count!',
         'Smooth reps!', 'Big energy!', 'Nice and controlled!', 'Own it!', 'Love it, keep going!']
-CHEER_P = ['Go Penny!', 'Come on Penny!', 'Beautiful, Penelope!', "That's it Penny!", 'Go girl!']
-CHEER_J = ['Go Jay Dog!', 'Come on Jay Dog!', "That's it Jen!", 'Go girl!', 'Yes Jay Dog!']
-CHEER_T = ['Go girls!', 'Come on ladies!', "Let's go FitGirls!", 'Go Penny, go Jay Dog!', 'Love it, ladies!']
-CALM_P = ['Nice work, Penny.', 'Beautiful, Penelope.', 'So strong, Penny.']
-CALM_J = ['Nice work, Jay Dog.', 'Lovely, Jen.', 'So strong, Jay Dog.']
+CHEER_P = ['Go Penny!', 'Come on Pen!', 'Beautiful, Penelope!', "That's it Penny!", 'Go girl!']
+CHEER_J = ['Go Jenna!', 'Come on Jenna!', "That's it Jen!", 'Go girl!', 'Yes Jay Dog!']
+CHEER_T = ['Go girls!', 'Come on ladies!', "Let's go FitGirls!", 'Go Penny, go Jenna!', 'Love it, ladies!']
+CALM_P = ['Nice work, Penny.', 'Beautiful, Penelope.', 'So strong, Pen.']
+CALM_J = ['Nice work, Jenna.', 'Lovely, Jen.', 'So strong, Jenna.']
 CALM_T = ['Nice work, ladies.', 'Beautiful work, girls.', 'So strong, you two.']
 PROFILES = [  # (af_heart share, speed): same coach, different reads
     (0.65, 1.12), (0.80, 1.08), (0.50, 1.15), (0.72, 1.18), (0.58, 1.06), (0.88, 1.13)]
@@ -54,15 +54,23 @@ def timer_variants(line, rnd):
     m = re.match(r"^(Let's go! )?Pene's turn\. (.+?)\. Jenna, (.+)\. Go!$", line)
     if m:
         x, y = m.group(2), m.group(3)
-        return [('t', f"Penelope, you're up. {x}. Jay Dog, {y}. Go!"),
-                ('t', f"Penny on {x}. Jen, {y}. Let's go!"),
+        return [('t', f"Penelope, you're up. {x}. Jenna, {y}. Go!"),
+                ('t', f"Pen on {x}. Jen, {y}. Let's go!"),
                 ('t', f"{x} for Penny! Jay Dog, {y}. {pick(HYPE)}")]
+    # Batch 69: both working at once (pairs and rotation timers)
+    m = re.match(r"^(Let's go! )?Pene, (.+?)\. Jenna, (.+)\. Go!$", line)
+    if m:
+        x, y = m.group(2), m.group(3)
+        return [('t', f"Penelope on {x}. Jenna, {y}. Go!"),
+                ('t', f"Pen, {x}. Jen, {y}. {pick(HYPE)}"),
+                ('t', f"{x} for Penny, {y} for Jay Dog. Go!"),
+                ('t', f"Penny, {x}. Jenna, {y}. {pick(HYPE)}")]
     if line == "Swap! Jenna's turn. Go!":
-        return [('t', "Swap! Jay Dog, you're up. Go!"), ('t', "Swap! Over to Jen. Let's go!"),
+        return [('t', "Swap! Jenna, you're up. Go!"), ('t', "Swap! Over to Jen. Let's go!"),
                 ('t', 'Swap! Your turn, Jay Dog. Show us how it is done!')]
     if line == 'And swap! Jenna, get set.':
-        return [('t', 'And swap! Jay Dog, get ready.'), ('t', 'Swap over! Jen, get set up.'),
-                ('t', 'Nice one Penny! Jay Dog, you are next.')]
+        return [('t', 'And swap! Jenna, get ready.'), ('t', 'Swap over! Jen, get set up.'),
+                ('t', 'Nice one Pen! Jay Dog, you are next.')]
     m = re.match(r'^Round done! (?:Big|Bigger) rest\. (\d+) seconds\.$', line)
     if m:
         n = m.group(1)
@@ -125,14 +133,14 @@ def tabata_variants(kind, name, rnd):
 
 TABATA_GENERIC = {
     'rest': [('a', 'And breathe.'), ('a', 'Rest. Shake it out.'), ('p', 'And rest. Nice work, Penny.'),
-             ('j', 'And rest. Nice work, Jay Dog.'), ('t', 'And rest. Beautiful, ladies.')],
+             ('j', 'And rest. Nice work, Jenna.'), ('t', 'And rest. Beautiful, ladies.')],
     'complete': [('a', 'Tabata done! That was seriously strong!'), ('a', 'And that is a wrap! You smashed it!'),
                  ('p', 'Tabata complete! Penelope, you absolutely smashed it!'),
                  ('j', 'Tabata complete! Jay Dog, you absolutely smashed it!'),
-                 ('t', 'Tabata complete! Penny and Jay Dog, you absolutely smashed it!')],
-    'go_generic': [('a', "Let's go!"), ('a', 'Go go go!'), ('p', 'Go Penny!'), ('j', 'Go Jay Dog!'), ('t', 'Go girls!')],
-    'tenmore_1': [('a', 'Ten more! Dig deep!'), ('p', 'Ten more, Penny! Keep pushing!'),
-                  ('j', 'Ten more, Jay Dog! Keep pushing!'), ('t', 'Ten more, ladies! Keep pushing!')],
+                 ('t', 'Tabata complete! Penny and Jenna, you absolutely smashed it!')],
+    'go_generic': [('a', "Let's go!"), ('a', 'Go go go!'), ('p', 'Go Penny!'), ('j', 'Go Jenna!'), ('t', 'Go girls!')],
+    'tenmore_1': [('a', 'Ten more! Dig deep!'), ('p', 'Ten more, Pen! Keep pushing!'),
+                  ('j', 'Ten more, Jenna! Keep pushing!'), ('t', 'Ten more, ladies! Keep pushing!')],
     'tenmore_2': [('a', 'Ten seconds! Do not stop now!'), ('p', 'Ten seconds, Penelope! You have got this!')],
     'tenmore_3': [('a', 'Ten to go! Stay strong!'), ('j', 'Ten to go, Jen! Stay strong!'), ('t', 'Ten to go, girls! Stay strong!')],
 }

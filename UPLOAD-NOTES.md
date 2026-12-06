@@ -2,6 +2,10 @@
 
 Drop these files into the repo root, replacing the existing ones (22 files as of Batch 28, still 22 in Batch 37, including the icon PNGs, tabata.js and coach-voice.json).
 
+## Batch 69 (7 Dec): coach names, more variety
+- **tools/make_voice_variants.py** — names rebalanced: mostly Penny (for Pene) and Jenna, with Pen, Penelope, Jen and Jay Dog now and then. New takes for the "Pene, X. Jenna, Y. Go!" lines in the pairs and rotation timers.
+- **timer-voice.json / coach-voice.json** — every named take re-recorded for Week 27 timers, cues and Week 27 Tabata moves (old Jay Dog heavy takes removed from all weeks). **sw.js** — pj-fitness-v53.
+
 ## Batch 68 (7 Dec): Week 27 Monday, 4 station bar rotation
 - **data.js** — Beast Pairs split into **Beast Bars: 4 Station Rotation** (Dip Hold, Dead Hang, Tricep Dips, Negative Pull Ups; 3 rounds, 40 sec work, 20 sec rotate, 45 sec round rest; Pene starts Station 1, Jenna Station 2) and **Beast Cables: Pulldown + Face Pull** (pairs, 3 rounds, 40/20, 30 sec round rest). Each bar card has Base, Level up and a Goal number.
 - **tracker.html** — new `rotation` timer type (both work at once, Jenna one station ahead).
