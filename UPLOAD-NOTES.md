@@ -2,6 +2,13 @@
 
 Drop these files into the repo root, replacing the existing ones (22 files as of Batch 28, still 22 in Batch 37, including the icon PNGs, tabata.js and coach-voice.json).
 
+## Batch 70 (13 Dec): Weeks 28, 29 and 30
+Pene: Week 27 had a missed session or two, so Week 28 holds steady (Week 27 weights). Weeks 29 and 30 are lighter holiday weeks (about 30 to 35 min, 4 sessions plus an optional Saturday; Christmas Day, Boxing Day and New Year's Day off). Jenna's and Ax's days aren't known yet, so this is the baseline: Ax lines on cards that use the Smith or Olympic bar, and Ax slots into Jenna's spot on the timers.
+- **Week 28, Mon 14 to Sat 19 Dec (hold steady):** Mon Upper: same 4 station bar rotation, 4 cable moves in 2 pairs (lat pulldown + face pull, seated row + pushdown), new incline press / single arm row / lateral raise / pike push ups, new 12 min EMOM (push press, push up to shoulder tap, high pull, tuck ups, plank jacks, rope). Tue Double Tabata (16 moves, only the rope repeats) + roller duo. Wed Yoga + Pilates with new roller mountain climbers and kneeling roll out. Thu Legs: pistols, dragons, single leg RDL, Cossack; 6 station Booty Rotation now on a rotation timer (Pene 1, Jenna 4); core Tabata with 5 new moves; Wall Sit Showdown. Fri Shed Race: Set It or Beat It (same course). Sat optional walk or rest.
+- **Week 29, Mon 21 to Sat 26 Dec (holiday):** Mon Upper Express (2 rounds bars, 4 cable moves, 10 min EMOM). Tue Jingle Bell Tabata + Pilates (new dumbbell snatch). Wed Legs + Booty Express (2 round rotation, 4 min ab blast). Thu Christmas Eve: 12 Days of Christmas for time. Sat Boxing Day walk, yoga or run (optional).
+- **Week 30, Mon 28 Dec to Sat 2 Jan (holiday):** Mon Upper Express (bars + Goal attempt, dumbbell station, 8 min AMRAP). Tue Tabata Double Shot + Pilates. Wed Legs + Glutes Express with a pistol test and dead hang showdown. Thu New Year's Eve: Countdown to Midnight (10 down to 1, laps either end). Sat New Year yoga + walk (optional).
+- **timer-voice.json / coach-voice.json** — 91 new timer lines and 10 new Tabata moves recorded (0 missing across the app). **sw.js** — pj-fitness-v54.
+
 ## Batch 69 (7 Dec): coach names, more variety
 - **tools/make_voice_variants.py** — names rebalanced: mostly Penny (for Pene) and Jenna, with Pen, Penelope, Jen and Jay Dog now and then. New takes for the "Pene, X. Jenna, Y. Go!" lines in the pairs and rotation timers.
 - **timer-voice.json / coach-voice.json** — every named take re-recorded for Week 27 timers, cues and Week 27 Tabata moves (old Jay Dog heavy takes removed from all weeks). **sw.js** — pj-fitness-v53.
