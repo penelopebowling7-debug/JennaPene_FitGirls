@@ -2,6 +2,9 @@
 
 Drop these files into the repo root, replacing the existing ones (22 files as of Batch 28, still 22 in Batch 37, including the icon PNGs, tabata.js and coach-voice.json).
 
+## Batch 70b (13 Dec): voice variety for Weeks 28 to 30
+- **timer-voice.json** — varied takes for every Week 28 to 30 timer line. **coach-voice.json** — varied takes for all 45 Tabata moves in Weeks 28 to 30. **sw.js** — pj-fitness-v55.
+
 ## Batch 70 (13 Dec): Weeks 28, 29 and 30
 Pene: Week 27 had a missed session or two, so Week 28 holds steady (Week 27 weights). Weeks 29 and 30 are lighter holiday weeks (about 30 to 35 min, 4 sessions plus an optional Saturday; Christmas Day, Boxing Day and New Year's Day off). Jenna's and Ax's days aren't known yet, so this is the baseline: Ax lines on cards that use the Smith or Olympic bar, and Ax slots into Jenna's spot on the timers.
 - **Week 28, Mon 14 to Sat 19 Dec (hold steady):** Mon Upper: same 4 station bar rotation, 4 cable moves in 2 pairs (lat pulldown + face pull, seated row + pushdown), new incline press / single arm row / lateral raise / pike push ups, new 12 min EMOM (push press, push up to shoulder tap, high pull, tuck ups, plank jacks, rope). Tue Double Tabata (16 moves, only the rope repeats) + roller duo. Wed Yoga + Pilates with new roller mountain climbers and kneeling roll out. Thu Legs: pistols, dragons, single leg RDL, Cossack; 6 station Booty Rotation now on a rotation timer (Pene 1, Jenna 4); core Tabata with 5 new moves; Wall Sit Showdown. Fri Shed Race: Set It or Beat It (same course). Sat optional walk or rest.
