@@ -19647,348 +19647,241 @@ window.SITE_DATA = {
           {
             "id": "mon",
             "label": "Monday",
-            "title": "Upper Express: Beast + EMOM",
-            "estTime": "30 to 35 min",
-            "note": "<strong>Holiday week, shorter and fun:</strong> about 30 to 35 minutes a session, same weights as Week 28. Turning up is the win this week. 🎄 <strong>Two levels on every card:</strong> <strong>Base</strong> is the starting point, <strong>Level up</strong> is the harder version. Pick yours each set. Two rounds on the bars, 4 cable moves, a 10 minute EMOM and done. <strong>Ax joining?</strong> He follows the card, and where there's an Ax line (no Smith machine, no Olympic bar) he takes that one. He slots into Jenna's spot on the timers.",
+            "title": "Easy Monday: Walk, Legs + Core",
+            "estTime": "35 to 40 min",
+            "note": "<strong>Easy on the neck and shoulders today:</strong> no bars, no cables, no hanging, nothing overhead, no jumping. <strong>Pick your version in the morning:</strong> <strong>Still catching or hard to turn?</strong> Just do the walk and call it a win. <strong>Looser but sore?</strong> Walk, then the two easy rotations with no weights. <strong>If any move makes it worse, leave that one out.</strong> <strong>Pene:</strong> Base on everything, bodyweight only. <strong>Jenna:</strong> Level up lines are yours if you want more. You both share the same timer, so you still train together.",
             "warmup": [
               {
-                "name": "Jumping Jacks",
-                "qty": "40 sec",
+                "name": "Gentle Marching on the Spot",
+                "qty": "60 sec, arms relaxed",
                 "weight": "Bodyweight",
-                "video": "https://www.youtube.com/results?search_query=Jumping%20Jacks%20exercise%20form",
+                "video": "https://www.youtube.com/results?search_query=marching%20on%20the%20spot",
                 "videoKnown": false
               },
               {
-                "name": "Arm Circles",
-                "qty": "10 each way",
+                "name": "Hip Circles",
+                "qty": "5 each way",
                 "weight": "Bodyweight",
-                "video": "https://www.youtube.com/results?search_query=Arm%20Circles%20exercise%20form",
+                "video": "https://www.youtube.com/results?search_query=Hip%20Circles%20exercise%20form",
                 "videoKnown": false
               },
               {
-                "name": "Scapular Push Ups",
-                "qty": "10",
+                "name": "Ankle Rocks",
+                "qty": "8 each side",
                 "weight": "Bodyweight",
-                "video": "https://www.youtube.com/results?search_query=Scapular%20Push%20Ups%20exercise%20form",
+                "video": "https://www.youtube.com/results?search_query=Ankle%20Rocks%20exercise%20form",
                 "videoKnown": false
               },
               {
-                "name": "Thread the Needle",
-                "qty": "5 each side",
+                "name": "Bodyweight Squats",
+                "qty": "8, slow and shallow",
                 "weight": "Bodyweight",
-                "video": "https://www.youtube.com/results?search_query=thread%20the%20needle%20stretch",
+                "video": "https://www.youtube.com/results?search_query=Bodyweight%20Squats%20exercise%20form",
                 "videoKnown": false
               }
             ],
             "blocks": [
               {
-                "name": "Beast Bars: 4 Station Rotation",
+                "name": "Easy Walk Together",
+                "rounds": 1,
+                "tempo": "No timer",
+                "formatNote": "<strong>Chat pace.</strong> Arms loose, shoulders soft, no hand weights. Five minutes out, five minutes back. If the walk is all you do today, that counts.",
+                "exercises": [
+                  {
+                    "name": "Easy Walk",
+                    "qty": "10 to 15 min, together",
+                    "weight": "Bodyweight",
+                    "video": "https://www.youtube.com/results?search_query=easy%20walk",
+                    "videoKnown": false,
+                    "station": "Outside",
+                    "steps": [
+                      "Walk at a pace where you can chat easily.",
+                      "Let your arms swing naturally and look ahead, not down at your phone."
+                    ],
+                    "watch": "shoulders creeping up towards your ears. Breathe out and let them drop."
+                  }
+                ]
+              },
+              {
+                "name": "Legs + Glutes: 4 Easy Stations",
                 "rounds": 2,
-                "tempo": "40 sec work, 20 sec rotate, 45 sec rest between rounds",
+                "tempo": "40 sec work, 20 sec rotate, 60 sec rest between rounds",
                 "timer": {
                   "type": "rotation",
                   "work": 40,
                   "move": 20,
-                  "betweenRounds": 45
+                  "betweenRounds": 60
                 },
-                "formatNote": "<strong>Two rounds today.</strong> Same targets, go for a Goal number on one station. <strong>Four stations, you both work at once.</strong> Pene starts on Station 1 (Dip Hold), Jenna starts on Station 2 (Dead Hang). When the timer says rotate, move to the next station (Jenna goes from 4 back round to 1). The stations alternate dip bar, pull up bar, dip bar, pull up bar, so you never need the same bar and your triceps rest while your grip works. <strong>Not every second of the 40 is work:</strong> do your reps or seconds, then rest until the rotate call.",
+                "formatNote": "<strong>You both work at once.</strong> Pene starts on Station 1, Jenna on Station 2, then rotate forward. Slow and smooth, stop well before you are tired.",
                 "exercises": [
                   {
-                    "name": "Dip Hold",
-                    "qty": "3 rounds · Base: 20 sec, feet off · Level up: 30 sec, feet off · Goal: 30 sec in one go",
+                    "name": "Sit to Stand Squat",
+                    "qty": "2 rounds · Base: bodyweight, slow · Level up: hold a 5 kg dumbbell at your chest",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=dip%20support%20hold%20beginner",
+                    "video": "https://www.youtube.com/results?search_query=sit%20to%20stand%20squat%20bench",
                     "videoKnown": false,
-                    "station": "Station 1 · Dip bar · stepping block underneath",
-                    "setup": [
-                      "Clip the dip bar attachment on and check it is locked in.",
-                      "Stepping block underneath so you can step up to the top."
-                    ],
+                    "station": "Station 1 · flat bench",
                     "steps": [
-                      "Step up and press to straight arms, hands beside your hips.",
-                      "Push the bars down hard so your shoulders sit low, far from your ears. Chest proud, legs squeezed together.",
-                      "Hold still. If you need to, step down, shake out, and step back up until you've banked your seconds."
+                      "Stand in front of the bench, feet hip width, arms relaxed or crossed.",
+                      "Sit back slowly for 3 seconds until you touch the bench.",
+                      "Press through your heels and stand tall."
                     ],
-                    "watch": "shoulders shrugging up to your ears. That is the moment to step down.",
+                    "watch": "dropping the last bit onto the bench. Stay in control.",
                     "variants": [
-                      "Toes resting on the block, 20 sec",
-                      "Feet off, 20 sec",
-                      "Feet off, 30 sec in one go"
+                      "Higher seat",
+                      "Bodyweight",
+                      "5 kg dumbbell at your chest"
                     ],
-                    "buddy": "Dead Hang"
+                    "weightFor": {
+                      "pene": "Bodyweight",
+                      "jenna": "5 kg dumbbell"
+                    }
                   },
                   {
-                    "name": "Dead Hang",
-                    "qty": "3 rounds · Base: 25 sec · Level up: 40 sec · Goal: 60 sec in one go",
+                    "name": "Low Step Ups",
+                    "qty": "2 rounds · Base: swap legs each rep, no weights · Level up: 3 kg dumbbell in each hand",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=dead%20hang%20beginner",
+                    "video": "https://www.youtube.com/results?search_query=low%20step%20up%20exercise%20form",
                     "videoKnown": false,
-                    "station": "Station 2 · Pull up bar · flat bench underneath",
+                    "station": "Station 2 · stepping block",
                     "steps": [
-                      "Step up on the bench and grab the bar a little wider than your shoulders, palms facing away.",
-                      "Step off and hang with straight arms. Gently draw your shoulders down away from your ears.",
-                      "Breathe and hold. Step back onto the bench before your grip gives out, then go again if you've got seconds left."
+                      "Place one whole foot on the block.",
+                      "Press through that heel to stand tall, then step down softly.",
+                      "Swap legs each rep."
                     ],
-                    "watch": "shrugging up to your ears. Shoulders down, neck long.",
+                    "watch": "rushing or bouncing down. Land quietly.",
                     "variants": [
-                      "Feet lightly on the bench, 25 sec",
-                      "Full hang, 25 to 30 sec",
-                      "Full hang, 40 sec"
+                      "Hold a wall for balance",
+                      "Bodyweight",
+                      "3 kg dumbbells"
                     ],
-                    "buddy": "Tricep Dips"
+                    "weightFor": {
+                      "pene": "Bodyweight",
+                      "jenna": "3 kg dumbbells"
+                    }
                   },
                   {
-                    "name": "Tricep Dips",
-                    "qty": "3 rounds · Base: 3 negatives, 3 sec down · Level up: 4 negatives, 5 sec down (start with a full dip if you have one) · Goal: your first full dip, then 3 to 5",
+                    "name": "Glute Bridge",
+                    "qty": "2 rounds · Base: two legs · Level up: single leg, swap at 20 sec",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=negative%20dips%20dip%20bar%20beginner",
+                    "video": "https://www.youtube.com/results?search_query=glute%20bridge%20exercise%20form",
                     "videoKnown": false,
-                    "station": "Station 3 · Dip bar · stepping block underneath",
+                    "station": "Station 3 · mat",
                     "steps": [
-                      "Step up to the top of the dip, arms straight, shoulders down.",
-                      "Triceps version: stay upright, elbows point straight back, not out to the sides.",
-                      "Lower slowly, counting out loud, until your elbows are about 90 degrees. Step back onto the block, step up to the top, repeat."
+                      "Roll onto your side first, then onto your back. Feet flat, arms relaxed by your sides.",
+                      "Press through your heels and lift your hips. Keep the weight on your upper back, not your neck.",
+                      "Squeeze for 2 seconds, lower slowly. Roll to your side to get up."
                     ],
-                    "watch": "elbows flaring or shoulders rolling forward at the bottom. Stop shallower rather than sink into your shoulders.",
+                    "watch": "turning your head or pushing it into the mat. If lying down is uncomfortable, do calf raises instead.",
                     "variants": [
-                      "Toes on the block for help, 3 sec down",
-                      "Feet off, 3 sec down",
-                      "Feet off, 5 sec down, or a full dip first"
-                    ],
-                    "buddy": "Negative Pull Ups"
+                      "Small lift",
+                      "Two legs",
+                      "Single leg"
+                    ]
                   },
                   {
-                    "name": "Negative Pull Ups",
-                    "qty": "3 rounds · Base: 3 negatives, 3 sec down · Level up: 4 negatives, 5 sec down · Goal: 5 sec down every rep, then your first pull up",
+                    "name": "Standing Calf Raise",
+                    "qty": "2 rounds · Base: two legs · Level up: single leg, swap at 20 sec",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=negative%20pull%20up%20beginner",
+                    "video": "https://www.youtube.com/results?search_query=standing%20calf%20raise%20exercise%20form",
                     "videoKnown": false,
-                    "station": "Station 4 · Pull up bar · flat bench underneath",
+                    "station": "Station 4 · wall for balance",
                     "steps": [
-                      "Stand on the bench and jump or step up so your chin is over the bar.",
-                      "Lower yourself as slowly as you can, counting out loud, until your arms are straight.",
-                      "Step back onto the bench and reset. Quality beats quantity."
+                      "Fingertips on the wall at about waist height.",
+                      "Rise up slowly, pause for a second, lower for 3 seconds."
                     ],
-                    "watch": "dropping fast at the bottom. Stop the set when you can't control the lowering.",
+                    "watch": "leaning your weight into your hands.",
                     "variants": [
-                      "3 reps, 3 sec down",
-                      "3 reps, 4 sec down",
-                      "4 reps, 5 sec down"
-                    ],
-                    "buddy": "Dip Hold"
+                      "Small range",
+                      "Two legs",
+                      "Single leg"
+                    ]
                   }
                 ]
               },
               {
-                "name": "Beast Cables: 4 Moves, 2 Pairs",
+                "name": "Core + Balance: 4 Easy Stations",
                 "rounds": 2,
-                "tempo": "40 sec turns, 20 sec swap, 30 sec rest between rounds",
+                "tempo": "40 sec work, 20 sec rotate, 60 sec rest between rounds",
                 "timer": {
-                  "type": "pairs",
-                  "turn": 40,
-                  "swap": 20,
-                  "betweenRounds": 30
+                  "type": "rotation",
+                  "work": 40,
+                  "move": 20,
+                  "betweenRounds": 60
                 },
-                "formatNote": "<strong>Both working.</strong> Pair 1: lat pulldown with rope hammer curls (side pulley at the bottom). Pair 2: seated cable row with rope face pulls (side pulley at head height).",
+                "formatNote": "<strong>Same idea, no crunches and no planks,</strong> so your neck and shoulders stay out of it. Head stays down on every floor move. Skip this one if you have had enough.",
                 "exercises": [
                   {
-                    "name": "Lat Pulldown",
-                    "qty": "Base: 10 on your Week 27 pin · Level up: 12 on the same pin, 3 sec lower",
-                    "weight": "Last week's pin",
-                    "video": "https://www.youtube.com/results?search_query=seated%20lat%20pulldown%20form%20beginner",
+                    "name": "Wall Sit",
+                    "qty": "2 rounds · Base: high sit, rest when you need to · Level up: thighs parallel",
+                    "weight": "Bodyweight",
+                    "video": "https://www.youtube.com/results?search_query=wall%20sit%20exercise%20form",
                     "videoKnown": false,
-                    "station": "Lat seat · overhead pulley · lat bar",
-                    "setup": [
-                      "Clip the lat bar onto the overhead pulley cable.",
-                      "Put the weight stack pin in the lightest plate.",
-                      "Sit on the lat seat and set the knee pad so your thighs are snug underneath it."
-                    ],
+                    "station": "Station 1 · clear wall",
                     "steps": [
-                      "Grab the bar a little wider than your shoulders, palms facing away. Sit tall, chest up.",
-                      "Pull your shoulder blades down first, then pull the bar to your collarbone, elbows heading to your back pockets.",
-                      "Let the bar rise slowly until your arms are straight. Shoulders stay down."
+                      "Back against the wall, slide down to a comfortable height.",
+                      "Arms relaxed by your sides, breathe steadily."
                     ],
-                    "watch": "leaning way back or pulling behind your head. Small lean only, bar to the front.",
+                    "watch": "pushing your head back into the wall.",
                     "variants": [
-                      "Lightest pin, 8 reps",
-                      "Lightest pin, 12 reps",
-                      "One pin heavier, 2 sec squeeze"
-                    ],
-                    "buddy": "Rope Hammer Curl"
-                  },
-                  {
-                    "name": "Rope Hammer Curl",
-                    "qty": "Base: 12 · Level up: 12, one pin up, 3 sec lower",
-                    "weight": "Lightest pin",
-                    "video": "https://www.youtube.com/results?search_query=cable%20rope%20hammer%20curl%20form",
-                    "videoKnown": false,
-                    "station": "Side pulley at the very bottom · rope",
-                    "setup": [
-                      "Pull the pop pin and slide the side pulley all the way to the bottom.",
-                      "Clip the rope on. Lightest pin to start."
-                    ],
-                    "steps": [
-                      "Face the pulley, hold the rope with palms facing each other, and take a small step back.",
-                      "Curl the rope up towards your shoulders, elbows tucked at your sides.",
-                      "Lower slowly all the way down."
-                    ],
-                    "watch": "rocking your body to lift it. Stand tall and go lighter.",
-                    "variants": [
-                      "One pin lighter",
-                      "Same pin, 3 sec return",
-                      "One pin heavier, 2 sec squeeze"
+                      "High sit, two short holds",
+                      "High sit, 40 sec",
+                      "Thighs parallel"
                     ]
                   },
                   {
-                    "name": "Seated Cable Row",
-                    "qty": "Base: 10, lightest pin · Level up: 12, one pin up, 2 sec squeeze",
-                    "weight": "Lightest pin",
-                    "video": "https://www.youtube.com/results?search_query=seated%20cable%20row%20form%20beginner",
+                    "name": "Heel Slides",
+                    "qty": "2 rounds · Base: one heel at a time · Level up: heel hovers just off the floor",
+                    "weight": "Bodyweight",
+                    "video": "https://www.youtube.com/results?search_query=lying%20heel%20slides%20core%20exercise",
                     "videoKnown": false,
-                    "station": "Lat seat · low row pulley · row foot plate",
-                    "setup": [
-                      "Swap the lat bar for the row handle (or the rope) on the low row cable.",
-                      "Put the weight stack pin in the lightest plate.",
-                      "Sit facing the stack with your feet flat on the row foot plate, knees soft."
-                    ],
+                    "station": "Station 2 · mat",
                     "steps": [
-                      "Sit tall, chest up, arms straight out holding the handle.",
-                      "Pull the handle to your belly button, squeezing your shoulder blades together, elbows close to your sides.",
-                      "Let your arms straighten slowly without rounding forward."
+                      "Lie on your back, knees bent, head down, arms relaxed by your sides.",
+                      "Breathe out and slowly slide one heel away until the leg is nearly straight.",
+                      "Slide it back and swap sides."
                     ],
-                    "watch": "rocking back and forth to move the weight. Your body stays still, only the arms move.",
+                    "watch": "low back arching off the mat. Make the slide shorter.",
                     "variants": [
-                      "Lightest pin, 10 reps",
-                      "Lightest pin, 12 reps",
-                      "One pin up, 2 sec squeeze"
+                      "Short slide",
+                      "Full slide",
+                      "Heel hovers"
                     ]
                   },
                   {
-                    "name": "Rope Face Pull",
-                    "qty": "Base: 12 · Level up: 15, 2 sec squeeze",
-                    "weight": "Lightest pin",
-                    "video": "https://www.youtube.com/results?search_query=cable%20face%20pull%20rope%20form",
-                    "videoKnown": false,
-                    "station": "Same rope · move pulley up to head height",
-                    "setup": [
-                      "Pull the pop pin and slide the pulley up to forehead height."
-                    ],
-                    "steps": [
-                      "Hold the rope with thumbs pointing back at you, arms out straight.",
-                      "Pull the rope towards your face, splitting the ends apart beside your ears. Elbows stay high.",
-                      "Squeeze between your shoulder blades for a second, then return slowly."
-                    ],
-                    "watch": "shrugging. Shoulders down, neck long.",
-                    "variants": [
-                      "One pin lighter",
-                      "Same pin, 3 sec return",
-                      "One pin heavier, 2 sec squeeze"
-                    ],
-                    "buddy": "Seated Cable Row"
-                  }
-                ]
-              },
-              {
-                "name": "EMOM Finisher: 10 Minutes",
-                "rounds": 1,
-                "tempo": "Every minute on the minute, 10 minutes",
-                "timer": {
-                  "type": "emom",
-                  "minutes": 10
-                },
-                "formatNote": "<strong>5 moves, twice through.</strong> Do the reps, rest the rest of the minute.",
-                "exercises": [
-                  {
-                    "name": "Skipping Rope",
-                    "qty": "Base: 40 sec · Level up: 50 sec",
-                    "weight": "Rope each",
-                    "video": "https://www.youtube.com/results?search_query=Skipping%20Rope%20exercise%20form",
-                    "videoKnown": false,
-                    "emom": "both on the ropes",
-                    "emomSay": "both on the ropes"
-                  },
-                  {
-                    "name": "Renegade Row",
-                    "qty": "Base: 6 from knees · Level up: 10",
-                    "weight": "5 kg dumbbells",
-                    "video": "https://www.youtube.com/results?search_query=dumbbell%20renegade%20row%20form",
-                    "videoKnown": false,
-                    "steps": [
-                      "High plank with your hands on two dumbbells, feet wide for balance.",
-                      "Row one dumbbell to your ribs while keeping your hips square to the floor.",
-                      "Place it down and row the other side."
-                    ],
-                    "watch": "hips twisting. Wider feet make it easier.",
-                    "variants": [
-                      "From your knees",
-                      "Feet wide",
-                      "Feet together"
-                    ],
-                    "weightFor": {
-                      "pene": "5 kg dumbbells",
-                      "jenna": "3 kg dumbbells"
-                    },
-                    "emom": "Base 6 from knees, Level up 10"
-                  },
-                  {
-                    "name": "Push Ups",
-                    "qty": "Base: 8 from knees · Level up: 10 full",
+                    "name": "Standing Side Leg Lifts",
+                    "qty": "2 rounds · swap legs at 20 sec",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=Push%20Ups%20exercise%20form",
+                    "video": "https://www.youtube.com/results?search_query=standing%20side%20leg%20lift%20exercise%20form",
                     "videoKnown": false,
+                    "station": "Station 3 · wall for balance",
                     "steps": [
-                      "Hands just wider than your shoulders, body in one straight line from head to heels. Squeeze your glutes and abs.",
-                      "Lower your chest towards the floor with elbows angled back like an arrow, not flared out like a T.",
-                      "Push the floor away to straight arms. The moment your hips sag, drop to your knees and finish the set."
+                      "Stand tall, fingertips on the wall.",
+                      "Lift one leg out to the side with toes facing forward, lower slowly."
                     ],
-                    "watch": "hips sagging or your head poking forward. A strong straight line beats more reps.",
+                    "watch": "leaning away from the lifting leg. Small and tall beats high.",
                     "variants": [
-                      "Ax or easier: hands on the stepping block",
-                      "Full push ups to form fail, rest on knees",
-                      "All 8 full, 3 sec lower"
-                    ],
-                    "emom": "Base 8 from knees, Level up 10 full"
+                      "Small lift",
+                      "Normal lift",
+                      "2 second pause at the top"
+                    ]
                   },
                   {
-                    "name": "Dumbbell Thrusters",
-                    "qty": "Base: 8 · Level up: 10",
-                    "weight": "5 kg dumbbells",
-                    "video": "https://www.youtube.com/results?search_query=dumbbell%20thruster%20form",
-                    "videoKnown": false,
-                    "steps": [
-                      "Dumbbells at your shoulders, feet shoulder width.",
-                      "Squat down, then drive up and press the dumbbells overhead in one smooth move.",
-                      "Bring them back to your shoulders as you sink into the next squat."
-                    ],
-                    "watch": "knees caving in. Push them out over your toes.",
-                    "variants": [
-                      "3 kg dumbbells",
-                      "5 kg dumbbells",
-                      "7 kg dumbbells"
-                    ],
-                    "weightFor": {
-                      "pene": "5 kg dumbbells",
-                      "jenna": "3 kg dumbbells"
-                    },
-                    "emom": "Base 8, Level up 10"
-                  },
-                  {
-                    "name": "Bicycle Crunch",
-                    "qty": "Base: 16 · Level up: 24",
+                    "name": "Single Leg Balance",
+                    "qty": "2 rounds · swap legs at 20 sec",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=bicycle%20crunch%20form",
+                    "video": "https://www.youtube.com/results?search_query=single%20leg%20balance%20exercise",
                     "videoKnown": false,
+                    "station": "Station 4 · near a wall",
                     "steps": [
-                      "Lie on your back, hands lightly behind your head, legs in tabletop.",
-                      "Twist your right elbow towards your left knee as the right leg goes long.",
-                      "Swap sides in a smooth pedalling action. Each touch counts as one."
+                      "Stand on one leg with a soft knee, eyes on one spot ahead.",
+                      "Keep a hand near the wall in case you wobble."
                     ],
-                    "watch": "pulling on your neck. Elbows wide, lift from your ribs.",
-                    "emom": "Base 16, Level up 24",
+                    "watch": "holding your breath.",
                     "variants": [
-                      "Feet tapping the floor",
-                      "Legs in the air, slow",
-                      "Legs in the air, steady pace"
+                      "Toe touching the floor",
+                      "One leg",
+                      "One leg, slow knee lifts"
                     ]
                   }
                 ]
@@ -19996,31 +19889,31 @@ window.SITE_DATA = {
             ],
             "cooldown": [
               {
-                "name": "Doorway Chest Stretch",
-                "qty": "30 sec",
-                "weight": "Bodyweight",
-                "video": "https://www.youtube.com/results?search_query=doorway%20chest%20stretch",
-                "videoKnown": false
-              },
-              {
-                "name": "Lat Stretch on a Doorframe",
+                "name": "Calf Stretch",
                 "qty": "30 sec each side",
                 "weight": "Bodyweight",
-                "video": "https://www.youtube.com/results?search_query=doorframe%20lat%20stretch",
+                "video": "https://www.youtube.com/results?search_query=Calf%20Stretch%20exercise%20form",
                 "videoKnown": false
               },
               {
-                "name": "Overhead Triceps Stretch",
-                "qty": "30 sec each side",
+                "name": "Standing Quad Stretch",
+                "qty": "30 sec each side, hold a wall",
                 "weight": "Bodyweight",
-                "video": "https://www.youtube.com/results?search_query=Overhead%20Triceps%20Stretch%20exercise%20form",
+                "video": "https://www.youtube.com/results?search_query=Standing%20Quad%20Stretch%20exercise%20form",
                 "videoKnown": false
               },
               {
-                "name": "Child's Pose",
-                "qty": "60 sec",
+                "name": "Hip Flexor Stretch",
+                "qty": "30 sec each side, arms down",
                 "weight": "Bodyweight",
-                "video": "https://www.youtube.com/results?search_query=Child's%20Pose%20stretch",
+                "video": "https://www.youtube.com/results?search_query=Hip%20Flexor%20Stretch%20exercise%20form",
+                "videoKnown": false
+              },
+              {
+                "name": "Box Breathing",
+                "qty": "5 slow rounds, shoulders soft",
+                "weight": "Bodyweight",
+                "video": "https://www.youtube.com/results?search_query=Box%20Breathing%20exercise%20form",
                 "videoKnown": false
               }
             ]

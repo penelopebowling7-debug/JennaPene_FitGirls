@@ -2,6 +2,9 @@
 
 Drop these files into the repo root, replacing the existing ones (22 files as of Batch 28, still 22 in Batch 37, including the icon PNGs, tabata.js and coach-voice.json).
 
+## Batch 71: Easy Monday for Week 29 (20 Dec 2026), pj-fitness-v56
+- **Week 29 Mon 21 Dec** is now Easy Monday: Walk, Legs + Core. No bars, cables, overhead, jumping, planks or crunches. Replaces Upper Express for this week only; the original is in commit c59e7b2.
+
 ## Batch 70b (13 Dec): voice variety for Weeks 28 to 30
 - **timer-voice.json** — varied takes for every Week 28 to 30 timer line. **coach-voice.json** — varied takes for all 45 Tabata moves in Weeks 28 to 30. **sw.js** — pj-fitness-v55.
 
