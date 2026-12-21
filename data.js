@@ -19923,7 +19923,7 @@ window.SITE_DATA = {
             "label": "Tuesday",
             "title": "Neck Friendly Tabata + Pilates",
             "estTime": "30 min",
-            "note": "<strong>Easy on the neck and traps today:</strong> nothing overhead, no weight on your hands, no rope, no jumping for Pene, and every floor move keeps your head resting on the mat. <strong>Pene:</strong> Base on everything, bodyweight only. <strong>Jenna and Ax:</strong> Level up lines are yours if you want more. Same timer, so you still train together. <strong>Shoulders down, eyes forward.</strong> If any move makes your neck worse, swap it for a march on the spot. Sharper pain, tingling down the arm or a headache means stop for today. 🎄",
+            "note": "<strong>Easy on the neck and traps today:</strong> nothing overhead, no weight on your hands, no rope, no jumping for Pene, and every floor move keeps your head resting on the mat. <strong>Pene: neck stretches go to the LEFT only.</strong> Never tip or turn your head to the right, physio orders. <strong>Pene:</strong> Base on everything, bodyweight only. <strong>Jenna and Ax:</strong> Level up lines are yours if you want more. Same timer, so you still train together. <strong>Shoulders down, eyes forward.</strong> If any move makes your neck worse, swap it for a march on the spot. Sharper pain, tingling down the arm or a headache means stop for today. 🎄",
             "warmup": [
               {
                 "name": "March on Spot",
@@ -19944,6 +19944,33 @@ window.SITE_DATA = {
                   "Keep it small and easy, no pushing into pain."
                 ],
                 "watch": "your chin poking forward. Keep your head level and still."
+              },
+              {
+                "name": "Chin Tucks",
+                "qty": "8 slow, 3 sec hold",
+                "weight": "Bodyweight",
+                "video": "https://www.youtube.com/results?search_query=Chin%20Tucks",
+                "videoKnown": false,
+                "steps": [
+                  "Sit or stand tall, eyes forward.",
+                  "Gently slide your chin straight back, like making a double chin.",
+                  "Hold 3 sec, then relax.",
+                  "Small and gentle, no tipping your head up, down or sideways."
+                ],
+                "watch": "pushing hard. It should feel like a light stretch at the base of your skull, not pain."
+              },
+              {
+                "name": "Shoulder Blade Squeezes",
+                "qty": "10 slow, 3 sec hold",
+                "weight": "Bodyweight",
+                "video": "https://www.youtube.com/results?search_query=Shoulder%20Blade%20Squeezes",
+                "videoKnown": false,
+                "steps": [
+                  "Arms relaxed by your sides.",
+                  "Draw your shoulder blades back and down, like sliding them into your back pockets.",
+                  "Hold 3 sec, then let go."
+                ],
+                "watch": "shrugging. Shoulders stay away from your ears."
               },
               {
                 "name": "Leg Swings",
@@ -20148,6 +20175,46 @@ window.SITE_DATA = {
                   "No pulling or rolling your head, just let it rest."
                 ],
                 "watch": "any urge to stretch hard. Let gravity do the work."
+              },
+              {
+                "name": "Left Side Neck Stretch",
+                "qty": "3 x 20 sec, LEFT side only",
+                "weight": "Bodyweight",
+                "video": "https://www.youtube.com/results?search_query=Left%20Side%20Neck%20Stretch",
+                "videoKnown": false,
+                "steps": [
+                  "Sit tall and let your right shoulder drop down.",
+                  "Slowly tip your LEFT ear towards your LEFT shoulder.",
+                  "Stop at a gentle stretch along the right side of your neck. Breathe.",
+                  "Bring your head back to the middle slowly. Do NOT stretch to the right."
+                ],
+                "watch": "pulling with your hand or going to the right. Gentle only, physio says left side only."
+              },
+              {
+                "name": "Look Left Turns",
+                "qty": "5 slow turns, LEFT only",
+                "weight": "Bodyweight",
+                "video": "https://www.youtube.com/results?search_query=Look%20Left%20Turns",
+                "videoKnown": false,
+                "steps": [
+                  "Sit tall, shoulders relaxed.",
+                  "Slowly turn your head to look over your LEFT shoulder, as far as is comfy.",
+                  "Hold 3 sec, come back to the middle.",
+                  "Do NOT turn to the right."
+                ],
+                "watch": "forcing the range. Go only as far as feels easy."
+              },
+              {
+                "name": "Shoulder Blade Squeezes",
+                "qty": "5 slow, lying or sitting",
+                "weight": "Bodyweight",
+                "video": "https://www.youtube.com/results?search_query=Shoulder%20Blade%20Squeezes",
+                "videoKnown": false,
+                "steps": [
+                  "Draw your shoulder blades back and down.",
+                  "Hold 3 sec, breathe out, relax."
+                ],
+                "watch": "shrugging up to your ears."
               }
             ]
           },
