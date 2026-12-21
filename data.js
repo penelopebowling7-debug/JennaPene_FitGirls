@@ -20041,14 +20041,15 @@ window.SITE_DATA = {
               {
                 "name": "Pilates Roller Duo: Head Down",
                 "rounds": 2,
-                "tempo": "40 sec turns, 15 sec swap, 45 sec rest between rounds",
+                "tempo": "40 sec each move together, 15 sec to change, 45 sec rest between rounds",
                 "timer": {
-                  "type": "partner",
-                  "turn": 40,
-                  "swap": 15,
-                  "betweenRounds": 45
+                  "type": "rotation",
+                  "work": 40,
+                  "move": 15,
+                  "betweenRounds": 45,
+                  "offset": 0
                 },
-                "formatNote": "<strong>One roller, take turns.</strong> Every move today has your head resting on the mat. One of you on the roller, the other on the mat move, then swap.",
+                "formatNote": "<strong>Two rollers, no waiting.</strong> You both do the same move at the same time, head resting down the whole time.",
                 "exercises": [
                   {
                     "name": "Foam Roller Bridge",
@@ -20067,8 +20068,7 @@ window.SITE_DATA = {
                       "Bridge and lower",
                       "Bridge with 3 sec hold",
                       "Single leg bridge"
-                    ],
-                    "buddy": "Heel Slides (head down, arms relaxed)"
+                    ]
                   },
                   {
                     "name": "Foam Roller Dead Bug",
@@ -20087,8 +20087,7 @@ window.SITE_DATA = {
                       "Legs only, arms stay down",
                       "Both legs in tabletop, arms only",
                       "Opposite arm and leg"
-                    ],
-                    "buddy": "Side Lying Leg Lifts (rest your head on your arm)"
+                    ]
                   },
                   {
                     "name": "Foam Roller Hamstring Curl",
@@ -20108,8 +20107,7 @@ window.SITE_DATA = {
                       "Pull the roller towards you with your heels, then push it away.",
                       "Keep your head and shoulders relaxed on the mat."
                     ],
-                    "watch": "pushing through your neck or shoulders. The work is in your hamstrings and glutes.",
-                    "buddy": "Clamshells (rest your head on your arm)"
+                    "watch": "pushing through your neck or shoulders. The work is in your hamstrings and glutes."
                   }
                 ]
               }

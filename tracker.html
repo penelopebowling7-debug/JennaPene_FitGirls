@@ -2347,7 +2347,7 @@ function buildSpecialSteps(block){
   //   Jenna one station ahead (t.offset, default 1), and you rotate forward.
   //   Solo, it's simply station 1 to the last.
   if(t.type === 'rotation'){
-    const n = exs.length, off = t.offset || 1;
+    const n = exs.length, off = t.offset === 0 ? 0 : (t.offset || 1); // Batch 76: offset 0 = same move together
     for(let si = 0; si < n; si++){
       const A = exs[si], B = exs[(si + off) % n], isLast = si === n - 1;
       if(isSolo()){
@@ -2356,14 +2356,14 @@ function buildSpecialSteps(block){
       } else {
         steps.push({ kind:'work', seconds:t.work, exName:A.name, exIndex:si, isFirst:si === 0,
           phaseLabel:'Rotation ' + (si + 1) + ' of ' + n + ', both working',
-          label:'Pene: ' + A.name + '  |  Jenna: ' + B.name,
-          say:(si === 0 ? "Let's go! " : '') + 'Pene, ' + A.name + '. Jenna, ' + B.name + '. Go!' });
+          label: off === 0 ? 'Together: ' + A.name : 'Pene: ' + A.name + '  |  Jenna: ' + B.name,
+          say:(si === 0 ? "Let's go! " : '') + (off === 0 ? A.name + ', together. Go!' : 'Pene, ' + A.name + '. Jenna, ' + B.name + '. Go!') });
       }
       if(!isLast){
         const nA = exs[si + 1], nB = exs[(si + 1 + off) % n];
         steps.push({ kind:'rest', seconds:t.move, exIndex:si, finishedExName:A.name, nextExName:nA.name,
-          phaseLabel:'Rotate', label: isSolo() ? 'Move to: ' + nA.name : 'Pene → ' + nA.name + '  |  Jenna → ' + nB.name,
-          say: isSolo() ? 'Rotate! ' + nA.name + ' next.' : 'Rotate! Shake it out and move to your next station.' });
+          phaseLabel:'Rotate', label: (isSolo() || off === 0) ? 'Next: ' + nA.name : 'Pene → ' + nA.name + '  |  Jenna → ' + nB.name,
+          say: (isSolo() || off === 0) ? 'Shake it out! ' + nA.name + ' next.' : 'Rotate! Shake it out and move to your next station.' });
       } else if(t.betweenRounds){
         steps.push({ kind:'rest', seconds:t.betweenRounds, exIndex:si, finishedExName:A.name, isBetweenRounds:true,
           phaseLabel:'Round rest', label:'Big rest before the next round', say:'Round done! Big rest. ' + t.betweenRounds + ' seconds.' });
