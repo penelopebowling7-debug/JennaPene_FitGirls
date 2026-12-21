@@ -19921,9 +19921,9 @@ window.SITE_DATA = {
           {
             "id": "tue",
             "label": "Tuesday",
-            "title": "Jingle Bell Tabata + Pilates",
+            "title": "Neck Friendly Tabata + Pilates",
             "estTime": "30 min",
-            "note": "<strong>Holiday week, shorter and fun:</strong> about 30 to 35 minutes a session, same weights as Week 28. Turning up is the win this week. 🎄 One big full body Tabata (8 moves, twice through) and a quick roller Pilates finisher. <strong>Two levels on every card:</strong> <strong>Base</strong> is the starting point, <strong>Level up</strong> is the harder version. Pick yours each set. <strong>Ax joining?</strong> He follows the card, and where there's an Ax line (no Smith machine, no Olympic bar) he takes that one. He slots into Jenna's spot on the timers.",
+            "note": "<strong>Easy on the neck and traps today:</strong> nothing overhead, no weight on your hands, no rope, no jumping for Pene, and every floor move keeps your head resting on the mat. <strong>Pene:</strong> Base on everything, bodyweight only. <strong>Jenna and Ax:</strong> Level up lines are yours if you want more. Same timer, so you still train together. <strong>Shoulders down, eyes forward.</strong> If any move makes your neck worse, swap it for a march on the spot. Sharper pain, tingling down the arm or a headache means stop for today. 🎄",
             "warmup": [
               {
                 "name": "March on Spot",
@@ -19933,6 +19933,19 @@ window.SITE_DATA = {
                 "videoKnown": false
               },
               {
+                "name": "Shoulder Rolls",
+                "qty": "10 back, 10 forward, slow and small",
+                "weight": "Bodyweight",
+                "video": "https://www.youtube.com/results?search_query=Shoulder%20Rolls%20exercise%20form",
+                "videoKnown": false,
+                "steps": [
+                  "Stand tall, arms relaxed by your sides.",
+                  "Roll your shoulders slowly back and down, then forward.",
+                  "Keep it small and easy, no pushing into pain."
+                ],
+                "watch": "your chin poking forward. Keep your head level and still."
+              },
+              {
                 "name": "Leg Swings",
                 "qty": "10 each leg",
                 "weight": "Bodyweight",
@@ -19940,23 +19953,16 @@ window.SITE_DATA = {
                 "videoKnown": false
               },
               {
-                "name": "Inchworms",
-                "qty": "5 slow",
+                "name": "Hip Circles",
+                "qty": "10 each way",
                 "weight": "Bodyweight",
-                "video": "https://www.youtube.com/results?search_query=inchworm%20exercise",
-                "videoKnown": false
-              },
-              {
-                "name": "World's Greatest Stretch",
-                "qty": "3 each side",
-                "weight": "Bodyweight",
-                "video": "https://www.youtube.com/results?search_query=world%27s%20greatest%20stretch%20how%20to",
+                "video": "https://www.youtube.com/results?search_query=standing%20hip%20circles%20warm%20up",
                 "videoKnown": false
               }
             ],
             "blocks": [
               {
-                "name": "Jingle Bell Tabata: Full Body",
+                "name": "Neck Friendly Tabata: Legs + Core",
                 "rounds": 1,
                 "tempo": "20 sec on / 10 sec off, 16 intervals (8 min)",
                 "timer": {
@@ -19965,98 +19971,74 @@ window.SITE_DATA = {
                   "rest": 10,
                   "intervals": 16
                 },
-                "formatNote": "<strong>8 moves, twice through.</strong> New move: the dumbbell snatch. Base: step it. Level up: jump it.",
+                "formatNote": "<strong>8 moves, twice through, all legs and head down core.</strong> No rope, burpees, snatches, planks or pressing today. Pene: Base. Jenna and Ax: Level up if you like.",
                 "exercises": [
                   {
-                    "name": "Skipping Rope",
-                    "qty": "2 intervals · Base: easy bounce · Level up: fast feet",
-                    "weight": "Rope each",
-                    "video": "https://www.youtube.com/results?search_query=Skipping%20Rope%20exercise%20form",
-                    "videoKnown": false
-                  },
-                  {
-                    "name": "Burpees",
-                    "qty": "2 intervals · Base: step back · Level up: jump back, jump up",
+                    "name": "High Knees",
+                    "qty": "2 intervals · Base: march, knees high · Level up: run them",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=burpee%20beginner%20form",
+                    "video": "https://www.youtube.com/results?search_query=High%20Knees%20exercise%20form",
                     "videoKnown": false
                   },
                   {
-                    "name": "Dumbbell Snatch",
-                    "qty": "2 intervals · alternate arms",
-                    "weight": "5 kg dumbbell",
-                    "video": "https://www.youtube.com/results?search_query=Dumbbell%20Snatch%20exercise%20form",
-                    "videoKnown": false,
-                    "weightFor": {
-                      "pene": "5 kg dumbbell",
-                      "jenna": "3 kg dumbbell"
-                    },
-                    "steps": [
-                      "One dumbbell on the floor between your feet. Hinge at the hips and grab it with one hand.",
-                      "Drive up through your legs and pull the dumbbell up close to your body, then punch it straight overhead.",
-                      "Lower it to your shoulder, then the floor, with control. Alternate arms."
-                    ],
-                    "watch": "swinging it out wide. Keep it close, legs do the work.",
-                    "variants": [
-                      "3 kg dumbbell",
-                      "5 kg dumbbell",
-                      "7 kg dumbbell"
-                    ]
-                  },
-                  {
-                    "name": "Bear Crawl",
-                    "qty": "2 intervals · forwards 4, back 4",
+                    "name": "Bodyweight Squats",
+                    "qty": "2 intervals · Base: bodyweight, smooth · Level up: hold a dumbbell at your chest",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=Bear%20Crawl%20exercise%20form",
+                    "video": "https://www.youtube.com/results?search_query=Bodyweight%20Squats%20exercise%20form",
                     "videoKnown": false
                   },
                   {
-                    "name": "Squat Jumps",
-                    "qty": "2 intervals · Base: squat to calf raise · Level up: jump",
+                    "name": "Glute Bridge",
+                    "qty": "2 intervals · Base: head and shoulders relaxed on the mat · Level up: 2 sec squeeze at the top",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=Squat%20Jumps%20exercise%20form",
-                    "videoKnown": false
-                  },
-                  {
-                    "name": "Up Down Plank",
-                    "qty": "2 intervals · swap the lead arm each time",
-                    "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=up%20down%20plank%20exercise",
-                    "videoKnown": false
-                  },
-                  {
-                    "name": "Dumbbell Arnold Press",
-                    "qty": "2 intervals · smooth twist",
-                    "weight": "4 kg dumbbells",
-                    "video": "https://www.youtube.com/results?search_query=dumbbell%20arnold%20press%20form",
+                    "video": "https://www.youtube.com/results?search_query=glute%20bridge%20exercise%20form",
                     "videoKnown": false,
                     "steps": [
-                      "Dumbbells in front of your shoulders, palms facing you.",
-                      "Press up and rotate your palms to face forward as your arms straighten.",
-                      "Reverse the twist on the way down."
+                      "Roll onto your side first, then onto your back. Feet flat, arms relaxed by your sides.",
+                      "Press through your heels and lift your hips. Keep the weight on your upper back, not your neck.",
+                      "Squeeze for 2 seconds, lower slowly. Roll to your side to get up."
                     ],
-                    "watch": "leaning back. Ribs down, tummy tight.",
-                    "variants": [
-                      "3 kg dumbbells",
-                      "4 kg dumbbells",
-                      "5 kg dumbbells"
-                    ],
-                    "weightFor": {
-                      "pene": "4 kg dumbbells",
-                      "jenna": "3 kg dumbbells"
-                    }
+                    "watch": "turning your head or pushing it into the mat. If lying down is uncomfortable, do calf raises instead."
                   },
                   {
-                    "name": "Pilates Criss Cross",
-                    "qty": "2 intervals · slow and long",
+                    "name": "Lateral Shuffle",
+                    "qty": "2 intervals · Base: step side to side · Level up: quick shuffle",
                     "weight": "Bodyweight",
-                    "video": "https://www.youtube.com/results?search_query=pilates%20criss%20cross",
+                    "video": "https://www.youtube.com/results?search_query=Lateral%20Shuffle%20exercise%20form",
+                    "videoKnown": false
+                  },
+                  {
+                    "name": "Reverse Lunges",
+                    "qty": "2 intervals · alternate legs · Base: hands on hips · Level up: dumbbells by your sides",
+                    "weight": "Bodyweight",
+                    "video": "https://www.youtube.com/results?search_query=Reverse%20Lunges%20exercise%20form",
+                    "videoKnown": false
+                  },
+                  {
+                    "name": "Flutter Kicks",
+                    "qty": "2 intervals · head stays DOWN on the mat · Base: knees soft, small kicks · Level up: legs lower",
+                    "weight": "Bodyweight",
+                    "video": "https://www.youtube.com/results?search_query=Flutter%20Kicks%20exercise%20form",
+                    "videoKnown": false
+                  },
+                  {
+                    "name": "Squat Pulses",
+                    "qty": "2 intervals · Base: shallow · Level up: deep",
+                    "weight": "Bodyweight",
+                    "video": "https://www.youtube.com/results?search_query=Squat%20Pulses%20exercise%20form",
+                    "videoKnown": false
+                  },
+                  {
+                    "name": "Butt Kicks",
+                    "qty": "2 intervals · Base: walk them · Level up: jog them",
+                    "weight": "Bodyweight",
+                    "video": "https://www.youtube.com/results?search_query=Butt%20Kicks%20exercise%20form",
                     "videoKnown": false
                   }
                 ]
               },
               {
-                "name": "Pilates Roller Duo",
+                "name": "Pilates Roller Duo: Head Down",
                 "rounds": 2,
                 "tempo": "40 sec turns, 15 sec swap, 45 sec rest between rounds",
                 "timer": {
@@ -20065,71 +20047,68 @@ window.SITE_DATA = {
                   "swap": 15,
                   "betweenRounds": 45
                 },
-                "formatNote": "<strong>One roller, take turns.</strong> One of you on the roller, the other on the mat move on the card, then swap.",
+                "formatNote": "<strong>One roller, take turns.</strong> Every move today has your head resting on the mat. One of you on the roller, the other on the mat move, then swap.",
                 "exercises": [
                   {
-                    "weight": "Foam roller",
-                    "video": "https://www.youtube.com/results?search_query=foam%20roller%20pike%20pilates",
-                    "videoKnown": false,
-                    "name": "Foam Roller Plank Pike",
+                    "name": "Foam Roller Bridge",
                     "qty": "2 rounds, slow and controlled",
-                    "station": "Floor · foam roller under your shins",
-                    "setup": [
-                      "Kneel on a mat and place the foam roller behind you.",
-                      "Walk your hands forward into a high plank with the roller under your shins."
-                    ],
+                    "weight": "Foam roller",
+                    "video": "https://www.youtube.com/results?search_query=foam%20roller%20bridge%20pilates%20hamstring",
+                    "videoKnown": false,
                     "steps": [
-                      "Hands under shoulders, body in a straight line, roller under your shins.",
-                      "Squeeze your abs and lift your hips high into an upside down V. The roller rolls down to your ankles.",
-                      "Lower slowly back to a straight plank. Move with your breath: breathe out as you lift."
+                      "Lie on your back, knees bent, heels resting on the foam roller, arms long by your sides.",
+                      "Squeeze your glutes and peel your spine up one bone at a time into a bridge. Keep the roller still.",
+                      "Roll back down slowly. Breathe out as you lift."
                     ],
-                    "watch": "sagging in the plank. Smaller pikes are fine, keep the plank strong.",
+                    "watch": "the roller wobbling away. Press your heels down evenly.",
+                    "station": "Mat · roller under your heels",
                     "variants": [
-                      "Knee tucks instead of pikes",
-                      "Half height pikes",
-                      "Full pike, 2 sec hold at the top"
+                      "Bridge and lower",
+                      "Bridge with 3 sec hold",
+                      "Single leg bridge"
                     ],
-                    "buddy": "Pilates Hundred (pump the arms, breathe in 5, out 5)"
+                    "buddy": "Heel Slides (head down, arms relaxed)"
                   },
                   {
                     "name": "Foam Roller Dead Bug",
-                    "qty": "2 rounds, slow and controlled",
+                    "qty": "2 rounds · head stays on the roller the whole time",
                     "weight": "Foam roller",
                     "video": "https://www.youtube.com/results?search_query=foam%20roller%20dead%20bug%20pilates%20exercise%20form",
                     "videoKnown": false,
-                    "station": "Mat · roller lengthways",
                     "steps": [
                       "Lie along the roller so your head and tailbone are both on it, feet on the floor.",
                       "Lift one leg to tabletop, then the other, arms reaching to the ceiling. Find your balance.",
                       "Slowly lower the opposite arm and leg, then bring them back. Swap sides."
                     ],
                     "watch": "wobbling off. Make the moves smaller, keep the tummy switched on.",
+                    "station": "Mat · roller lengthways, head supported",
                     "variants": [
-                      "One foot always on the floor",
+                      "Legs only, arms stay down",
                       "Both legs in tabletop, arms only",
                       "Opposite arm and leg"
                     ],
-                    "buddy": "Pilates Hundred, knees bent"
+                    "buddy": "Side Lying Leg Lifts (rest your head on your arm)"
                   },
                   {
-                    "name": "Foam Roller Kneeling Roll Out",
-                    "qty": "2 rounds · Base: 6 small rolls · Level up: 8 long rolls, 2 sec at the far end",
+                    "name": "Foam Roller Hamstring Curl",
                     "weight": "Foam roller",
-                    "video": "https://www.youtube.com/results?search_query=Foam%20Roller%20Kneeling%20Roll%20Out%20exercise%20form",
                     "videoKnown": false,
-                    "station": "Mat · roller across, under your forearms",
-                    "steps": [
-                      "Kneel on the mat with your forearms resting on the roller in front of you.",
-                      "Tummy tight, roll the roller forward along your forearms as your body lengthens out.",
-                      "Go only as far as you can keep your back flat, then pull back to start with your abs."
-                    ],
-                    "watch": "your lower back dipping. Shorter rolls until the core can hold it.",
+                    "video": "https://www.youtube.com/results?search_query=Foam%20Roller%20Hamstring%20Curl",
+                    "qty": "2 rounds · Base: 6 curls · Level up: 8 curls with hips up the whole time",
+                    "station": "Mat · heels on the roller",
                     "variants": [
-                      "Short rolls",
-                      "Long rolls",
-                      "Long rolls, 2 sec hold at the far end"
+                      "Hips down, just curl",
+                      "Hips up, 6 curls",
+                      "Hips up, 8 slow curls"
                     ],
-                    "buddy": "Superman Hold"
+                    "steps": [
+                      "Lie on your back, arms by your sides, heels on the roller.",
+                      "Lift your hips into a bridge.",
+                      "Pull the roller towards you with your heels, then push it away.",
+                      "Keep your head and shoulders relaxed on the mat."
+                    ],
+                    "watch": "pushing through your neck or shoulders. The work is in your hamstrings and glutes.",
+                    "buddy": "Clamshells (rest your head on your arm)"
                   }
                 ]
               }
@@ -20157,11 +20136,18 @@ window.SITE_DATA = {
                 "videoKnown": false
               },
               {
-                "name": "Child's Pose",
-                "qty": "45 sec",
+                "name": "Gentle Neck Release",
                 "weight": "",
-                "video": "https://www.youtube.com/results?search_query=child's%20pose%20stretch",
-                "videoKnown": false
+                "videoKnown": false,
+                "video": "https://www.youtube.com/results?search_query=Gentle%20Neck%20Release",
+                "qty": "60 sec, lying down",
+                "steps": [
+                  "Lie on your back, knees bent, head supported on the mat.",
+                  "Let your shoulders sink down away from your ears.",
+                  "Breathe slowly in for 4, out for 6.",
+                  "No pulling or rolling your head, just let it rest."
+                ],
+                "watch": "any urge to stretch hard. Let gravity do the work."
               }
             ]
           },
