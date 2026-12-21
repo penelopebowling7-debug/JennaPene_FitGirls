@@ -2363,7 +2363,7 @@ function buildSpecialSteps(block){
         const nA = exs[si + 1], nB = exs[(si + 1 + off) % n];
         steps.push({ kind:'rest', seconds:t.move, exIndex:si, finishedExName:A.name, nextExName:nA.name,
           phaseLabel:'Rotate', label: (isSolo() || off === 0) ? 'Next: ' + nA.name : 'Pene → ' + nA.name + '  |  Jenna → ' + nB.name,
-          say: (isSolo() || off === 0) ? 'Shake it out! ' + nA.name + ' next.' : 'Rotate! Shake it out and move to your next station.' });
+          say: off === 0 ? 'Shake it out! ' + nA.name + ' next.' : isSolo() ? 'Rotate! ' + nA.name + ' next.' : 'Rotate! Shake it out and move to your next station.' });
       } else if(t.betweenRounds){
         steps.push({ kind:'rest', seconds:t.betweenRounds, exIndex:si, finishedExName:A.name, isBetweenRounds:true,
           phaseLabel:'Round rest', label:'Big rest before the next round', say:'Round done! Big rest. ' + t.betweenRounds + ' seconds.' });
