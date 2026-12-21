@@ -19649,7 +19649,7 @@ window.SITE_DATA = {
             "label": "Monday",
             "title": "Easy Monday: Walk, Legs + Core",
             "estTime": "35 to 40 min",
-            "note": "<strong>Easy on the neck and shoulders today:</strong> no bars, no cables, no hanging, nothing overhead, no jumping. <strong>Pick your version in the morning:</strong> <strong>Still catching or hard to turn?</strong> Just do the walk and call it a win. <strong>Looser but sore?</strong> Walk, then the two easy rotations with no weights. <strong>If any move makes it worse, leave that one out.</strong> <strong>Pene:</strong> Base on everything, bodyweight only. <strong>Jenna:</strong> Level up lines are yours if you want more. You both share the same timer, so you still train together.",
+            "note": "<strong>Skipped: rested the neck.</strong> Closed off on purpose, nothing to log. <strong>Easy on the neck and shoulders today:</strong> no bars, no cables, no hanging, nothing overhead, no jumping. <strong>Pick your version in the morning:</strong> <strong>Still catching or hard to turn?</strong> Just do the walk and call it a win. <strong>Looser but sore?</strong> Walk, then the two easy rotations with no weights. <strong>If any move makes it worse, leave that one out.</strong> <strong>Pene:</strong> Base on everything, bodyweight only. <strong>Jenna:</strong> Level up lines are yours if you want more. You both share the same timer, so you still train together.",
             "warmup": [
               {
                 "name": "Gentle Marching on the Spot",
@@ -19916,7 +19916,8 @@ window.SITE_DATA = {
                 "video": "https://www.youtube.com/results?search_query=Box%20Breathing%20exercise%20form",
                 "videoKnown": false
               }
-            ]
+            ],
+            "skippedDay": true
           },
           {
             "id": "tue",

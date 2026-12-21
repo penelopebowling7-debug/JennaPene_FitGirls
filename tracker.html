@@ -1283,6 +1283,9 @@ let completedDaysCache = (function(){
 // that person's phone.
 function soloSuffix(){ return isSolo() ? '@' + trainingMode : ''; }
 function isDayCompleted(week, day){
+  // Batch 75: a day set as skippedDay in data.js (e.g. rest for an injury)
+  // counts as closed off, on every device, without logging any numbers.
+  if(day && day.skippedDay) return true;
   const base = keyFor(week.id, day.id);
   return completedDaysCache.includes(base) || (isSolo() && completedDaysCache.includes(base + soloSuffix()));
 }
@@ -1563,7 +1566,7 @@ function renderTabs(){
     const b = document.createElement('div');
     b.className = 'day-tab' + (i===state.dayIdx?' active':'') + (d.isNew?' new':'');
     if(dayDone) b.style.opacity = '0.6';
-    b.innerHTML = (dayDone ? d.label + ' ✓' : d.label) + '<span class="sub">' + d.title.split(' ')[0] + '</span>';
+    b.innerHTML = (d.skippedDay ? d.label + ' ⏭' : dayDone ? d.label + ' ✓' : d.label) + '<span class="sub">' + d.title.split(' ')[0] + '</span>';
     b.onclick = ()=>{ state.dayIdx = i; persistState(); renderAll(); };
     dayTabs.appendChild(b);
   });

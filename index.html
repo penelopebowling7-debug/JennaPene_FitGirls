@@ -242,7 +242,7 @@
   }
   const keyFor = (w, d) => w.id + '__' + d.id;
   // A day counts as done if you did it together, or either of you did it solo.
-  const isDone = (w, d) => completed.some(k => k === keyFor(w, d) || k.indexOf(keyFor(w, d) + '@') === 0);
+  const isDone = (w, d) => (d && d.skippedDay) || completed.some(k => k === keyFor(w, d) || k.indexOf(keyFor(w, d) + '@') === 0);
 
   function emojiFor(title){
     const t = String(title || '').toLowerCase();
